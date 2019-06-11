@@ -65,3 +65,5 @@ class AddStuffToUsers < ActiveRecord::Migration[5.2]
   end
 end
 ```
+# Delete a column 
+* `rails generate migration Remove**FieldName**From**TableName** field_name:datatype`
