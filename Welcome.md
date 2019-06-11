@@ -3,14 +3,14 @@ This website and this associated wifi intend to be my main cheat sheet after Le 
 Here are the main structure as planed today :
 * Ruby On Rails
   * Start a new projet
-  * DataBases with Active record
+  * singular or plural ?
   * Deployment on Heroku
   * Routing
+  * DataBases with Active record
   * Forms (Simple_form, form_for, form_tag)
   * images
   * pundit
   * Overview of rails helper
-  * singular or plural ?
   * Seed and Faker
   * cookies
   * Search
