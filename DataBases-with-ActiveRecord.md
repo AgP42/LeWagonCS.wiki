@@ -1,9 +1,11 @@
+# Link
+[Article Medium](https://medium.com/forest-admin/rails-migrations-tricks-guide-code-cheatsheet-included-dca935354f22)
 # Create a DB with empty schema
 * `rails db:create` --> not always necessary
-# Create a new table
+# Create a new table associated to a model
 > A table is usually associated to a model, so we should create a model to have the migration generated
 
-> A model is always SINGULAR, buut the table generated will be PLURIAL
+> A model is always SINGULAR, but the table generated will be PLURIAL
 * `rails generate model Restaurant name:string stars:integer`
 * `rails g model Review name content:text restaurant:references`
 
@@ -40,4 +42,26 @@ class CreateRequests < ActiveRecord::Migration[5.2]
 end
 ```
 When it is ok, run the migration with : `rails db:migrate`
+# Create table without model
+* `rails generate migration CreateUser`
 
+and then update the migration file as before
+# Create a join table
+* `rails generate migration CreateJoinTableCabpoolLocality cabpool locality`
+# Add fields to an existing table
+* `rails generate migration AddEmailToUsers email:string` --> va générer direct avec la ligne pour la nouvelle column
+sinon : 
+* `rails g migration AddStuffToUsers` : Va créer une nouvelle migration pour la table users
+
+then manually edit the file : 
+```
+class AddStuffToUsers < ActiveRecord::Migration[5.2]
+  def change
+    add_column :users, :first_name, :string
+    add_column :users, :last_name, :string
+    add_column :users, :address, :string
+    add_column :users, :profile_pic, :string
+    add_column :users, :due_date, :date
+  end
+end
+```
