@@ -2,9 +2,9 @@ This website and this associated wifi intend to be my main cheat sheet after Le 
 
 Here are the main structure as planed today :
 * Ruby On Rails
-  * Start a new projet
+  * Start a new projet --> done
   * singular or plural ?
-  * Deployment on Heroku
+  * Deployment on Heroku --> done
   * Routing
   * DataBases with Active record
   * Forms (Simple_form, form_for, form_tag)
