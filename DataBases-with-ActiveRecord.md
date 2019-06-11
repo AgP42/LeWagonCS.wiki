@@ -1,5 +1,11 @@
 # Link
 [Article Medium](https://medium.com/forest-admin/rails-migrations-tricks-guide-code-cheatsheet-included-dca935354f22)
+
+[Le Wagon DB Tool](https://kitt.lewagon.com/db/)
+
+[Le Wagon ActiveRecord Basics](https://kitt.lewagon.com/knowledge/lectures/03-AR-Database%2F03-ActiveRecord-Basics#source)
+
+[Le Wagon ActiveRecord Associations & Validations](https://kitt.lewagon.com/knowledge/lectures/03-AR-Database%2F04-ActiveRecord-Advanced#source)
 # Create a DB with empty schema
 * `rails db:create` --> not always necessary
 # Create a new table associated to a model
