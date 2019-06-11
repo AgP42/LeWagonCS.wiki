@@ -1,1 +1,25 @@
-Welcome to the LeWagonCS wiki!
+This website and this associated wifi intend to be my main cheat sheet after Le Wagon bootcamp. 
+
+Here are the main structure as planed today :
+* Ruby On Rails
+  * Start a new projet
+  * singular or plural ?
+  * Deployment on Heroku
+  * Routing
+  * DataBases with Active record
+  * Forms (Simple_form, form_for, form_tag)
+  * images
+  * pundit
+  * Overview of rails helper
+  * Seed and Faker
+  * cookies
+  * Search
+  * selection of JS npm packages
+  * Selection of Rails Gem packages
+* How To
+  * Sweet alert 2
+  * Address autocompletion
+  * Chat with active cable
+  * devise with multi user
+  * AJAX
+  * Mapbox
