@@ -6,7 +6,7 @@ Here are the main structure as planed today :
   * singular or plural ?
   * Deployment on Heroku --> done
   * Routing
-  * DataBases with Active record
+  * DataBases with Active record --> done
   * Forms (Simple_form, form_for, form_tag)
   * images
   * pundit
