@@ -6,7 +6,6 @@
 * Login : `heroku login` --> will ask you to open your browser
 * Create an Heroku app : `heroku create $YOUR_APP_NAME --region eu` --> if no name : will generate one
 * Let's deploy : `git push heroku master`
-
 * Migrate the db : `heroku run rails db:migrate`
 # Usefull commands :
 * open in your browser : `heroku open`
