@@ -16,3 +16,19 @@
 * `hub create` (Require the gem 'hub')
 * (`git remote -v`)
 * `git push origin master`
+
+## Create a controller
+> A controller is always PLURIAL
+* `rails generate controller pages contact about` --> this create a controller named 'PagesController' with 2 methods : 'contact' and 'about', with the associated views and routes.  
+* `rails g controller requests index show new create edit update destroy` --> a controller with full CRUD
+
+## Create a model
+> A model is always SINGULAR
+> The model is associated to a table in the DB, the migration will be created by rails with the model
+* `rails generate model Restaurant name:string stars:integer`
+* `rails g model Review name content:text restaurant:references` 
+> if no type given : "String"
+* Then : `rails db:migrate`
+
+## In case of error
+* `rails destroy [...]` with reverse any `rails generate [...]
