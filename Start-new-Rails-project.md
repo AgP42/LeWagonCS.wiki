@@ -8,6 +8,14 @@
   * New project with local SQLite DB :`rails new nom-du-projet --skip-active-storage`
   * New project with production PostgreSQL DB : `rails new nom-du-projet --webpack --database=postgresql` Puis il faut créer la base avec `rails db:create`
   * New project with Le Wagon minimal template : `rails new \ --database postgresql \ --webpack \ -m https://raw.githubusercontent.com/lewagon/rails-templates/master/minimal.rb \ CHANGE_THIS_TO_YOUR_RAILS_APP_NAME`
+### Le Wagon Minimal template
+
+This is included already if you created the project with the minimal template, otherwise :
+* `yarn add bootstrap` `yarn add jquery popper.js`
+* ajouter dans le gemfile : `gem 'simple_form'` puis `bundle install` 
+* `rails generate simple_form:install --bootstrap`
+* `mv app/assets/stylesheets/application.css app/assets/stylesheets/application.scss`
+* in /* app/assets/stylesheets/application.scss */ : `@import "bootstrap/scss/bootstrap";`
 
 ## First commit
 * `cd nom-du-projet`
