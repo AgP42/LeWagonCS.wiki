@@ -66,4 +66,21 @@ class AddStuffToUsers < ActiveRecord::Migration[5.2]
 end
 ```
 # Delete a column 
-* `rails generate migration Remove**FieldName**From**TableName** field_name:datatype`
+* `rails generate migration RemoveFieldNameFromTableName field_name:datatype`
+# Change a column name
+* `rails g migration ChangeColumnName`
+```
+class ChangeColumnName < ActiveRecord::Migration
+  def change
+    rename_column :table_name, :old_column, :new_column
+  end
+end
+```
+
+# DB commands : 
+* `rails db:create` Create the db with empty schema
+* `rails db:migrate` To write the first schema or any schema modif
+* `rails db:seed` Run the db/seed.rb file
+* `rails db:rollback` Reverse last migration. Can be launched several time to reverse several migrations. Then remove migration file manually
+* `rails db:drop` Delete the DB
+* `rails db:reset` Drop + redo the actual schema + seed
