@@ -37,9 +37,9 @@ end
 ```
 And in the controller itself : 
 ```
-  def top
-    @restaurants = Restaurant.where(stars: 5)
-  end
+def top
+  @restaurants = Restaurant.where(stars: 5)
+end
 ```
 
 ## member
@@ -57,8 +57,25 @@ end
 ```
 And in the controller itself : 
 ```
-  def chef
-    @restaurant = Restaurant.find(params[:id])
-    @chef_name = @restaurant.chef
-  end
+def chef
+  @restaurant = Restaurant.find(params[:id])
+  @chef_name = @restaurant.chef
+end
 ```
+
+## Nested resources
+> On a separate controller, for element attached to one of the main element. The new model has a reference to the main one (Review belongs_to restaurant)
+
+> It allow to have in the params both the id of the element and the id of the "parent" element. `params[:id]` and `params[restaurant_id]`
+
+> Access in `GET /restaurants/42/reviews/new`
+> or `POST /restaurants/42/reviews`
+
+```
+Rails.application.routes.draw do
+  resources :restaurants do
+    resources :reviews, only: [ :new, :create ]
+  end
+end
+```
+
