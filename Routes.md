@@ -16,6 +16,6 @@
   * delete "restaurants/:id", to: "restaurants#destroy"
 will generate : 
 
-![routes](img/Capture d’écran du 2019-06-12 10-08-27.png)
+![routes](https://raw.githubusercontent.com/AgP42/LeWagonCS/master/img/Capture%20d%E2%80%99%C3%A9cran%20du%202019-06-12%2010-08-27.png)
 
 * Limiter à certaines : `resources :restaurants, only: [:create, :index, :destroy]`
