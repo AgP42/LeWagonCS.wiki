@@ -1,5 +1,6 @@
 Lecture done : 
 1. Routing, controllers & Views
+2. Models & CRUD
 
 This website and this associated wifi intend to be my main cheat sheet after Le Wagon bootcamp. 
 
