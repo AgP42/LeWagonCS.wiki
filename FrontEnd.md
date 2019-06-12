@@ -37,6 +37,7 @@ body {
 }
 ```
 ## SCSS nesting
+> don't do more than 1 level
 ```
 .banner {
   background: red;
@@ -44,4 +45,13 @@ body {
     font-size: 50px;
   }
 }
+## SCSS chaining
+```
+a {
+  color: grey;
+  &:hover {
+    color: black;
+  }
+}
+```
 ```
