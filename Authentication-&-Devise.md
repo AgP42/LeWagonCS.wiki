@@ -1,0 +1,22 @@
+# Link
+[Authentication & Devise Lecture](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F06-Airbnb-Devise#source)
+
+[Devise multiuser](https://github.com/plataformatec/devise/wiki/How-to-Setup-Multiple-Devise-User-Models)
+# Multiuser tricks
+* `devise_group :client, contains: [:nurse, :user]` => to be written in any controller
+
+Full example [source](https://www.rubydoc.info/github/plataformatec/devise/Devise%2FControllers%2FHelpers%2FClassMethods:devise_group):
+``` 
+devise_group :blogger, contains: [:user, :admin]
+
+Generated methods:
+  authenticate_blogger!  # Redirects unless user or admin are signed in
+  blogger_signed_in?     # Checks whether there is either a user or an admin signed in
+  current_blogger        # Currently signed in user or admin
+  current_bloggers       # Currently signed in user and admin
+
+Use:
+  before_action :authenticate_blogger!              # Redirects unless either a user or an admin are authenticated
+  before_action ->{ authenticate_blogger! :admin }  # Redirects to the admin login page
+  current_blogger :user                             # Preferably returns a User if one is signed in
+```
