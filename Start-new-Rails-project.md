@@ -2,13 +2,18 @@
 [First rails lecture](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F01-Rails-intro#source)
 
 # Create new project
+## Think !
+* Model : quelles sont les infos à manipuler
+* Controller : contient toutes nos “user actions”
+* View : user interactions
+* Routeur
 ## Init
 * Go to correct folder : `cd ~/code/AgP42`
 * Create the project with one of the following method : 
   * New project with local SQLite DB :`rails new nom-du-projet --skip-active-storage`
   * New project with production PostgreSQL DB : `rails new nom-du-projet --webpack --database=postgresql` Puis il faut créer la base avec `rails db:create`
   * New project with Le Wagon minimal template : `rails new \ --database postgresql \ --webpack \ -m https://raw.githubusercontent.com/lewagon/rails-templates/master/minimal.rb \ CHANGE_THIS_TO_YOUR_RAILS_APP_NAME`
-### Le Wagon Minimal template
+#### Le Wagon Minimal template
 
 This is included already if you created the project with the minimal template, otherwise :
 * `yarn add bootstrap` `yarn add jquery popper.js`
