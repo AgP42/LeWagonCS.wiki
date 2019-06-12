@@ -5,6 +5,13 @@ This website and this associated wifi intend to be my main cheat sheet after Le 
 
 [Le Wagon Cheat Sheet](https://agp42.github.io/LeWagonCS/main.html)
 
+Basics commands on the terminal : 
+* `rails console` or `rails c`, quit with `exit`
+* `rails serve' or `rails s`, will serve on [http://localhost:3000/](http://localhost:3000/), to kill it : Ctrl + C
+* `rails --version`
+* Open the browser to the new Git repo : `hub browse`
+* Open Sublim Text on the current folder : `stt`
+
 Here are the main structure as planed today :
 * Ruby On Rails
   * Start a new projet --> done
