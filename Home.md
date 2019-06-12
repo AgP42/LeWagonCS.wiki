@@ -12,7 +12,7 @@ Here are the main structure as planed today :
   * Forms (Simple_form, form_for, form_tag)
   * images
   * pundit
-  * Overview of rails helper
+  * Overview of rails helper --> started
   * Seed and Faker
   * cookies
   * Search
