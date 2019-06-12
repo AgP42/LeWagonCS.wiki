@@ -6,3 +6,4 @@
     * [**Routes**](Routes)
     * [**Model Data Validation**](Model-data-validation)
     * [**Rails helpers**](Rails-helpers)
+    * [**FrontEnd**](FrontEnd-structure)
