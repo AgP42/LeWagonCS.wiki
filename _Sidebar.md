@@ -5,3 +5,4 @@
     * [**DataBases with ActiveRecord**](DataBases-with-ActiveRecord)
     * [**Routes**](Routes)
     * [**Model Data Validation**](Model-data-validation)
+    * [**Rails helpers**](Rails-helpers)
