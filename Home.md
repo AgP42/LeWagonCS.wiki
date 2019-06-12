@@ -4,8 +4,9 @@ Lecture done :
 3. Advanced Routing
 4. Front End
 5. Hosting & Image Upload
+6. Authentication & Devise
 
-This website and this associated wifi intend to be my main cheat sheet after Le Wagon bootcamp. 
+This website and this associated file intend to be my main cheat sheet after Le Wagon bootcamp. 
 
 [Le Wagon Cheat Sheet](https://agp42.github.io/LeWagonCS/main.html)
 
@@ -38,6 +39,6 @@ Here are the main structure as planed today :
   * Sweet alert 2
   * Address autocompletion
   * Chat with active cable
-  * devise with multi user
+  * devise with multi user --> done
   * AJAX
   * Mapbox
