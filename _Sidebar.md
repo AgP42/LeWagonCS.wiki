@@ -10,4 +10,4 @@
     * [**FrontEnd**](FrontEnd)
     * [**Forms**](Forms-(form_for,-simple_form,-form_tag))
     * [**Images**](Image-hosting-(cloudinary))
-    * [**Seed**](seed)
+    * [**DB Seed**](DB-Seed)
