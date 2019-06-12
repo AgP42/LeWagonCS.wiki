@@ -14,6 +14,7 @@
   * get "restaurants/:id/edit", to: "restaurants#edit"
   * patch "restaurants/:id", to: "restaurants#update"
   * delete "restaurants/:id", to: "restaurants#destroy"
+
 will generate : 
 
 ![routes](https://raw.githubusercontent.com/AgP42/LeWagonCS/master/img/Capture%20d%E2%80%99%C3%A9cran%20du%202019-06-12%2010-08-27.png)
