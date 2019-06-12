@@ -2,7 +2,7 @@
 ```
 .
 └── app
-    ├── assets  (Thursday)
+    ├── assets
     │   └── images
     │   └── stylesheets
     ├── controllers
