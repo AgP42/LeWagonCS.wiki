@@ -3,6 +3,8 @@
 
 [Rails guide Routing](https://guides.rubyonrails.org/routing.html)
 
+# When we are lost
+> `rails routes` --> display all the routes
 # Basics routes
 * Les 7 routes du CRUD en 1 ligne : `resources :restaurants`
 * Correspond to :
