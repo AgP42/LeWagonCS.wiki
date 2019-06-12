@@ -1,11 +1,15 @@
 # Content on this page
-* [Link](DataBases-with-ActiveRecord#link)
+* [Links](DataBases-with-ActiveRecord#links)
 * [Create a DB with empty schema](DataBases-with-ActiveRecord#create-a-db-with-empty-schema)
 * [Create a new table](DataBases-with-ActiveRecord#create-a-new-table)
+  * [associated to a model](DataBases-with-ActiveRecord#new-table-associated-to-a-model)
+  * [without model](DataBases-with-ActiveRecord#new-table-without-model)
+  * [join table](DataBases-with-ActiveRecord#create-a-join-table)
 * [Table modification](DataBases-with-ActiveRecord#table-modifications)
+  * [add column](DataBases-with-ActiveRecord#add-column-to-an-existing-table)
 * [DB commands](DataBases-with-ActiveRecord#db-commands-)
 
-# Link
+# Links
 [Article Medium](https://medium.com/forest-admin/rails-migrations-tricks-guide-code-cheatsheet-included-dca935354f22)
 
 [Le Wagon DB Tool](https://kitt.lewagon.com/db/)
@@ -63,7 +67,7 @@ and then update the migration file as before
 ## Create a join table
 * `rails generate migration CreateJoinTableCabpoolLocality cabpool locality`
 # Table modifications
-## Add fields to an existing table
+## Add column to an existing table
 * `rails generate migration AddEmailToUsers email:string` --> va générer direct avec la ligne pour la nouvelle column
 sinon : 
 * `rails g migration AddStuffToUsers` : Va créer une nouvelle migration pour la table users
@@ -82,6 +86,9 @@ end
 ```
 ## Delete a column 
 * `rails generate migration RemoveFieldNameFromTableName field_name:datatype`
+ou
+* `remove_column :nurse_languages, :nurse_id`
+
 ## Change a column name
 * `rails g migration ChangeColumnName`
 ```
@@ -91,13 +98,60 @@ class ChangeColumnName < ActiveRecord::Migration
   end
 end
 ```
-## methods to be used in `change`
+## rename_table
+```
+class ChangeNursesToNursesOld < ActiveRecord::Migration[5.2]
+  def change
+    rename_table :nurses, :nurses_old
+  end
+end
+```
+## add references (existing column)
+### normal references
+```
+class AddNurseToLanguageNurses < ActiveRecord::Migration[5.2]
+  def change
+    add_reference :nurse_languages, :nurse, foreign_key: true
+  end
+end
+```
+### polymorphic reference
+> Polymorphic references allow to reference one OR another table_id. To do so, 2 fields are added : type and id
 
-* add_column
-* change_column
-* rename_column
-* remove_column
+> example here : On the table "messages", the "author" can be a "user" or a "nurse"
+```
+class AddAuthorToMessages < ActiveRecord::Migration[5.2]
+  def change
+    add_reference :messages, :author, polymorphic: true, index: true
+  end
+end
+```
+Result on the schema (table "messages") : 
+```
+    t.index ["author_type", "author_id"], name: "index_messages_on_author_type_and_author_id"
+    t.index ["request_id"], name: "index_messages_on_request_id"
+```
+And on the models : 
+* message : 
+   ```
+   belongs_to :request
+   belongs_to :author, polymorphic: true`
+   ```
+* user AND nurse : 
+   ```
+   has_many :requests
+   has_many :messages, through: :requests
+   has_many :messages, :as => :author
+   ```
 
+# Drop table
+```
+class DropOldNurses < ActiveRecord::Migration[5.2]
+  def change
+    drop_table :old_nurses
+  end
+end
+```
 # DB commands : 
 * `rails db:create` Create the db with empty schema
 * `rails db:migrate` To write the first schema or any schema modif
