@@ -1,3 +1,5 @@
+[Faker](seed#faker)
+
 # Faker
 ## Docu
 [Faker readme](https://github.com/stympy/faker/blob/master/README.md)
