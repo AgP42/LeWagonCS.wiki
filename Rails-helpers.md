@@ -15,4 +15,4 @@
 
 ## images
 * `<%= image_tag "logo.png", alt: "Le Wagon", width: 200 %>` --> go display images located on the assets
-
+* `<%= cl_image_tag @article.photo, height: 300, width: 400, crop: :fill %>` --> from cloudinary
