@@ -37,8 +37,8 @@ article.save
 > Download them locally first to avoid several call and be faster : `curl https://....... > db/site.html
 
 ```
-require 'open-uri'
-require 'nokogiri'
+require 'open-uri' # no gem to add
+require 'nokogiri' # no gem to add
 
 file = "db/berliner-hebammenliste.html"
 html_file = open(file).read
