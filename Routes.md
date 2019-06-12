@@ -23,7 +23,7 @@ will generate :
 
 # Advances routes
 ## Collection
-> An extra route on the same controller
+> An extra route on the same controller, for a selection of the same element
 
 > Access in : GET /restaurants/top
 ```
@@ -35,3 +35,6 @@ Rails.application.routes.draw do
   end
 end
 ```
+
+## member
+> Details about an element
