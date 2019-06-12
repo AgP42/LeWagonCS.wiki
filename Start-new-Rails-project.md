@@ -41,6 +41,21 @@ This is included already if you created the project with the minimal template, o
 * `rails generate model Restaurant name:string stars:integer`
 * `rails g model Review name content:text restaurant:references` 
 > if no type given : "String"
+
+It will generate the following migration : 
+```
+# db/migrate/YYYYMMDDHHMMSS_create_restaurants.rb
+class CreateRestaurants < ActiveRecord::Migration[5.1]
+  def change
+    create_table :restaurants do |t|
+      t.string :name
+      t.integer :stars
+
+      t.timestamps
+    end
+  end
+end
+```
 * Then : `rails db:migrate`
 
 ## In case of error
