@@ -2,6 +2,7 @@ Lecture done :
 1. Routing, controllers & Views
 2. Models & CRUD
 3. Advanced Routing
+4. Front End
 
 This website and this associated wifi intend to be my main cheat sheet after Le Wagon bootcamp. 
 
@@ -23,7 +24,7 @@ Here are the main structure as planed today :
   * Deployment on Heroku --> done
   * Routing --> done
   * DataBases with Active record --> done
-  * Forms (Simple_form, form_for, form_tag)
+  * Forms (Simple_form, form_for, form_tag) --> started
   * images
   * pundit
   * Overview of rails helper --> started
