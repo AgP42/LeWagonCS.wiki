@@ -1,3 +1,5 @@
+# Link
+[Front end lecture](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F04-Rails-mister-cocktail#source)
 # Files structures
 ```
 .
@@ -5,6 +7,18 @@
     ├── assets
     │   └── images
     │   └── stylesheets
+            ├── components
+            │   ├── _index.scss               # Main components stylesheet
+            │   ├── _alert.scss
+            │   └── _navbar.scss
+            ├── config
+            │   ├── _bootstrap_variables.scss # Bootstrap variables override
+            │   ├── _colors.scss              # Colors variables 🎨
+            │   └── _fonts.scss               # Fonts variables ✍️
+            ├── pages
+            │   ├── _index.scss               # Main pages stylesheet
+            │   └── _home.scss
+            └── application.scss              # Main stylesheet - Open it!
     ├── controllers
     │   └── application_controller.rb
     ├── javascript
@@ -20,6 +34,23 @@
             └── index.html.erb
 ```
 ![Layout/views](https://raw.githubusercontent.com/AgP42/LeWagonCS/master/img/layout_view.png)
+# Bootstrap
+> Create the project with Le Wagon minital template, or do it manually, check the page [Start-new-Rails-project](Start-new-Rails-project)
+
+To enable Bootstrap responsiveness:
+```
+<!-- app/views/layouts/application.html.erb -->
+
+<!DOCTYPE html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+  <!-- [...] -->
+```
+# Add image to asset with CURL
+* `curl https://raw.githubusercontent.com/lewagon/fullstack-images/master/lewagon_logo.png > \
+  app/assets/images/logo.png`
 # scss
 ## SCSS variables
 > You can now define graphic variables 🚀
@@ -45,6 +76,7 @@ body {
     font-size: 50px;
   }
 }
+```
 ## SCSS chaining
 ```
 a {
@@ -54,4 +86,14 @@ a {
   }
 }
 ```
+## images in scss
+```
+/* app/assets/stylesheets/_logo.scss */
+
+.logo {
+  background-image: asset-url('logo.png');
+  background-size: cover;
+  height: 100px;
+  width: 250px;
+}
 ```
