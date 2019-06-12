@@ -20,3 +20,18 @@ will generate :
 ![routes](https://raw.githubusercontent.com/AgP42/LeWagonCS/master/img/Capture%20d%E2%80%99%C3%A9cran%20du%202019-06-12%2010-08-27.png)
 
 * Limiter à certaines : `resources :restaurants, only: [:create, :index, :destroy]`
+
+# Advances routes
+## Collection
+> An extra route on the same comtroller
+
+> Access in : GET /restaurants/top
+```
+Rails.application.routes.draw do
+  resources :restaurants do
+    collection do                       # collection => no restaurant id in URL
+      get 'top'                         # RestaurantsController#top
+    end
+  end
+end
+```
