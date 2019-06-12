@@ -1,4 +1,13 @@
-[Faker](seed#faker)
+# Content on this page
+* [Faker](seed#faker)
+* [Cleaning DB](seed#cleaning-db)
+* [Creating record on DB table](seed#creating-record-on-db-table)
+* [Image on Cloudinary from an URL](seed#image-on-cloudinary-from-an-url)
+* [Address with Geocoding](seed#address-with-geocoding)
+* [From scrapping data](seed#seed-from-scrapping-data)
+* [Full example](seed#complex-example)
+
+***
 
 # Faker
 ## Docu
