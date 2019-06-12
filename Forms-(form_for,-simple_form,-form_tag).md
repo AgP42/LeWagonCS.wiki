@@ -30,7 +30,20 @@ form_for with bootstrap :
 > Bonne pratique : definir la form dans un partial qui sera appelée pour new et edit via `<%= render 'form', restaurant: @restaurant %>`
 
 ## simple_form
-* `<%= simple_form_for [@restaurant, @review] do |f| %>` Va renvoyer un HTTP request POST `restaurant_reviews_path`
+```
+# app/views/reviews/new.html.erb
+<%= simple_form_for [@restaurant, @review] do |f| %>
+  <%= f.input :content %>
+  <%= f.submit "add a review", class: "btn btn-primary" %>
+<% end %>
+```
+> Va renvoyer un HTTP request POST `restaurant_reviews_path`
+```
+Helper 	                                HTTP request
+`form_for(@review)` 	                POST **`reviews_path`**
+`form_for([@restaurant, @review])` 	POST **`restaurant_reviews_path`**
+```
+
 
 # Grab the datas on the controller
 ```
