@@ -1,6 +1,11 @@
 # Forms
 ## form_for
 > send a post by default
+```
+Helper 	                                HTTP request
+`form_for(@review)` 	                POST **`reviews_path`**
+`form_for([@restaurant, @review])` 	POST **`restaurant_reviews_path`**
+```
 
 ```
 <%= form_for(@restaurant) do |f| %>
@@ -38,12 +43,24 @@ form_for with bootstrap :
 <% end %>
 ```
 > Va renvoyer un HTTP request POST `restaurant_reviews_path`
-```
-Helper 	                                HTTP request
-`form_for(@review)` 	                POST **`reviews_path`**
-`form_for([@restaurant, @review])` 	POST **`restaurant_reviews_path`**
-```
 
+simple_for manage itself the validation error, but if we want to display them anyway : 
+```
+<!-- app/views/restaurants/_form.html.erb -->
+<%= simple_form_for(@restaurant) do |f| %>
+  <% if @restaurant.errors.any? %>
+    <div class="errors-container">
+      <ul>
+        <% @restaurant.errors.full_messages.each do |message| %>
+          <li><%= message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <!-- [...] all the fields -->
+<% end %>
+```
 
 # Grab the datas on the controller
 ```
