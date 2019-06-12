@@ -5,7 +5,6 @@
 
 # Basics routes
 * Les 7 routes du CRUD en 1 ligne : `resources :restaurants`
-
 * Correspond to :
   * get "restaurants", to: "restaurants#index"
   * get "restaurants/new", to: "restaurants#new"
@@ -15,5 +14,7 @@
   * get "restaurants/:id/edit", to: "restaurants#edit"
   * patch "restaurants/:id", to: "restaurants#update"
   * delete "restaurants/:id", to: "restaurants#destroy"
+will generate : 
+
 
 * Limiter à certaines : `resources :restaurants, only: [:create, :index, :destroy]`
