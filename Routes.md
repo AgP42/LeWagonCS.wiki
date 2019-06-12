@@ -23,7 +23,7 @@ will generate :
 
 # Advances routes
 ## Collection
-> An extra route on the same comtroller
+> An extra route on the same controller
 
 > Access in : GET /restaurants/top
 ```
