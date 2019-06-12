@@ -29,7 +29,7 @@ Here are the main structure as planed today :
   * images --> done
   * pundit
   * Overview of rails helper --> started
-  * Seed and Faker --> started
+  * Seed and Faker --> done
   * cookies
   * Search
   * selection of JS npm packages
