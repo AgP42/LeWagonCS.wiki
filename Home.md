@@ -7,7 +7,7 @@ Here are the main structure as planed today :
   * Start a new projet --> done
   * singular or plural ?
   * Deployment on Heroku --> done
-  * Routing
+  * Routing --> done
   * DataBases with Active record --> done
   * Forms (Simple_form, form_for, form_tag)
   * images
