@@ -1,7 +1,7 @@
 # Forms
 ## form_for
-> form_for will send a post by default
-* form_for : `<%= form_for(@restaurant) do |f| %>`
+> send a post by default
+
 ```
 <%= form_for(@restaurant) do |f| %>
   <%= f.label :name %>
@@ -27,6 +27,7 @@ form_for with bootstrap :
   <%= f.submit class: 'btn btn-primary' %>
 <% end %>
 ```
+> Bonne pratique : definir la form dans un partial qui sera appelée pour new et edit via `<%= render 'form', restaurant: @restaurant %>`
 
 ## simple_form
 * `<%= simple_form_for [@restaurant, @review] do |f| %>` Va renvoyer un HTTP request POST `restaurant_reviews_path`
