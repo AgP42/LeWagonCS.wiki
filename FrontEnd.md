@@ -20,3 +20,28 @@
             └── index.html.erb
 ```
 ![Layout/views](https://raw.githubusercontent.com/AgP42/LeWagonCS/master/img/layout_view.png)
+# scss
+## SCSS variables
+> You can now define graphic variables 🚀
+```
+// Defining a variable
+$gray: #F4F4F4;
+$spacer: 8px;
+
+body {
+  background: $gray; // Using this variable
+}
+
+.btn {
+  padding: $spacer ($spacer * 3);
+}
+```
+## SCSS nesting
+```
+.banner {
+  background: red;
+  h1 {
+    font-size: 50px;
+  }
+}
+```
