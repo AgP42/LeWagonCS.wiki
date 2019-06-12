@@ -1,5 +1,5 @@
 # Content on this page
-[Link](link)
+[Link](DataBases-with-ActiveRecord#link)
 
 # Link
 [Article Medium](https://medium.com/forest-admin/rails-migrations-tricks-guide-code-cheatsheet-included-dca935354f22)
