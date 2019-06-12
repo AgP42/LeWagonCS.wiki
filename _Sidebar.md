@@ -8,4 +8,5 @@
     * [**Model Data Validation**](Model-data-validation)
     * [**Rails helpers**](Rails-helpers)
     * [**FrontEnd**](FrontEnd)
-    * [**forms**](Forms-(form_for,-simple_form,-form_tag))
+    * [**Forms**](Forms-(form_for,-simple_form,-form_tag))
+    * [**Images**](Image-hosting-(cloudinary))
