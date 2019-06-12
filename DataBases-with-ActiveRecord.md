@@ -8,7 +8,8 @@
 [Le Wagon ActiveRecord Associations & Validations](https://kitt.lewagon.com/knowledge/lectures/03-AR-Database%2F04-ActiveRecord-Advanced#source)
 # Create a DB with empty schema
 * `rails db:create` --> not always necessary
-# Create a new table associated to a model
+# Create a new table
+## new table associated to a model
 > A table is usually associated to a model, so we should create a model to have the migration generated
 
 > A model is always SINGULAR, but the table generated will be PLURIAL
@@ -48,13 +49,14 @@ class CreateRequests < ActiveRecord::Migration[5.2]
 end
 ```
 When it is ok, run the migration with : `rails db:migrate`
-# Create table without model
+## new table without model
 * `rails generate migration CreateUser`
 
 and then update the migration file as before
-# Create a join table
+## Create a join table
 * `rails generate migration CreateJoinTableCabpoolLocality cabpool locality`
-# Add fields to an existing table
+# Table modifications
+## Add fields to an existing table
 * `rails generate migration AddEmailToUsers email:string` --> va générer direct avec la ligne pour la nouvelle column
 sinon : 
 * `rails g migration AddStuffToUsers` : Va créer une nouvelle migration pour la table users
@@ -71,9 +73,9 @@ class AddStuffToUsers < ActiveRecord::Migration[5.2]
   end
 end
 ```
-# Delete a column 
+## Delete a column 
 * `rails generate migration RemoveFieldNameFromTableName field_name:datatype`
-# Change a column name
+## Change a column name
 * `rails g migration ChangeColumnName`
 ```
 class ChangeColumnName < ActiveRecord::Migration
@@ -82,6 +84,12 @@ class ChangeColumnName < ActiveRecord::Migration
   end
 end
 ```
+## methods to be used in `change`
+
+* add_column
+* change_column
+* rename_column
+* remove_column
 
 # DB commands : 
 * `rails db:create` Create the db with empty schema
