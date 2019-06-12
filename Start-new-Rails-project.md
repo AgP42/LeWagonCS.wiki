@@ -14,13 +14,32 @@
   * New project with production PostgreSQL DB : `rails new nom-du-projet --webpack --database=postgresql` Puis il faut créer la base avec `rails db:create`
   * New project with Le Wagon minimal template : `rails new \ --database postgresql \ --webpack \ -m https://raw.githubusercontent.com/lewagon/rails-templates/master/minimal.rb \ CHANGE_THIS_TO_YOUR_RAILS_APP_NAME`
 #### Le Wagon Minimal template
+* Bootstrap, (JS Dependency: jQuery & Popper.js)
+* Font Awesome
+* Simple Form
+* Autoprefixer
+* Le Wagon's Stylesheets
 
 This is included already if you created the project with the minimal template, otherwise :
-* `yarn add bootstrap` `yarn add jquery popper.js`
-* ajouter dans le gemfile : `gem 'simple_form'` puis `bundle install` 
-* `rails generate simple_form:install --bootstrap`
-* `mv app/assets/stylesheets/application.css app/assets/stylesheets/application.scss`
-* in /* app/assets/stylesheets/application.scss */ : `@import "bootstrap/scss/bootstrap";`
+* Bootstrap : `yarn add bootstrap` `yarn add jquery popper.js`
+* Simple_form, font-awesome and autoprefixer : 
+  * ajouter dans le gemfile : 
+   ```
+   # Gemfile
+   gem 'autoprefixer-rails'
+   gem 'font-awesome-sass', '~> 5.6.1'
+   gem 'simple_form'
+   ```
+  * puis `bundle install` and `rails generate simple_form:install --bootstrap`
+* SCSS : `mv app/assets/stylesheets/application.css app/assets/stylesheets/application.scss`
+* Bootstrap in scss : in /* app/assets/stylesheets/application.scss */ : `@import "bootstrap/scss/bootstrap";`
+* Le wagon stylesheet : 
+   ```
+   rm -rf app/assets/stylesheets
+   curl -L https://github.com/lewagon/rails-stylesheets/archive/master.zip > stylesheets.zip
+   unzip stylesheets.zip -d app/assets && rm -f stylesheets.zip && rm -f app/assets/rails-stylesheets-master/README.md
+   mv app/assets/rails-stylesheets-master app/assets/stylesheets
+   ```
 
 ## First commit
 * `cd nom-du-projet`
