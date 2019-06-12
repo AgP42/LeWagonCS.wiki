@@ -78,4 +78,13 @@ Rails.application.routes.draw do
   end
 end
 ```
+## Namespaced routing
+> To have 2 controllers with the same name but for different users (admin or nurse/parent)
 
+```
+Rails.application.routes.draw do
+  namespace :admin do
+    resources :restaurants, only: [:index]
+  end
+end
+```
