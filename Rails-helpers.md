@@ -3,8 +3,15 @@
 # Helpers
 ## links
 > Sortcut Sublim : lt + tab
+### simple links
 * `<%= link_to ANCHOR_TEXT, ANCHOR_URL %>`
 * Links : `<%= link_to "Know more about us", about_path %>` 
+
+### Delete
+* `<%= link_to "Delete", restaurant_path(restaurant),`
+      `method: :delete,`
+      `data: { confirm: "Are you sure?" } %>`
+
 
 ## images
 * `<%= image_tag "logo.png", alt: "Le Wagon", width: 200 %>` --> go display images located on the assets
