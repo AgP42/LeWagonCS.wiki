@@ -14,6 +14,8 @@
 * [drop table](DataBases-with-ActiveRecord#drop-table)
 * [DB commands](DataBases-with-ActiveRecord#db-commands-)
 
+***
+
 # Links
 [Article Medium](https://medium.com/forest-admin/rails-migrations-tricks-guide-code-cheatsheet-included-dca935354f22)
 
