@@ -2,6 +2,13 @@
 ```
 .
 └── app
+    ├── assets  (Thursday)
+    │   └── images
+    │   └── stylesheets
+    ├── controllers
+    │   └── application_controller.rb
+    ├── javascript
+    ├── models
     └── views
         ├── layouts
         │   └── application.html.erb
