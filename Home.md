@@ -9,6 +9,7 @@ Basics commands on the terminal :
 * `rails console` or `rails c`, quit with `exit`
 * `rails serve' or `rails s`, will serve on [http://localhost:3000/](http://localhost:3000/), to kill it : Ctrl + C
 * `rails --version`
+* `hub create` : create a new github repo (need the gem hub to be installed)
 * Open the browser to the new Git repo : `hub browse`
 * Open Sublim Text on the current folder : `stt`
 
