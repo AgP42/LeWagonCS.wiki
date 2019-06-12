@@ -1,9 +1,11 @@
 * [**Home**](home)
 * Ruby On Rails
     * [**Start new Rails project**](Start-new-Rails-project)
+    * [**Good Practices**](Good-practices)
     * [**Deployment on Heroku**](Deployment-on-Heroku)
     * [**DataBases with ActiveRecord**](DataBases-with-ActiveRecord)
     * [**Routes**](Routes)
     * [**Model Data Validation**](Model-data-validation)
     * [**Rails helpers**](Rails-helpers)
     * [**FrontEnd**](FrontEnd-structure)
+    * [**forms**](Forms-(form_for,-simple_form,-form_tag))
