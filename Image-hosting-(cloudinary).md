@@ -25,3 +25,6 @@
   style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.2)),
          url('<%= cl_image_path @article.photo, height: 300, width: 400, crop: :fill %>')">
   ```
+
+# Display image from assets
+`<%= image_tag "logo.png", alt: "Le Wagon", width: 200 %>` --> to display images located on the assets/images
