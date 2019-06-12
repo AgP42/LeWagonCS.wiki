@@ -7,6 +7,7 @@ This website and this associated wifi intend to be my main cheat sheet after Le 
 
 Basics commands on the terminal : 
 * `rails console` or `rails c`, quit with `exit`
+* `rails console --sandbox` --> any change done on the DB will be rollback at exit
 * `rails serve' or `rails s`, will serve on [http://localhost:3000/](http://localhost:3000/), to kill it : Ctrl + C
 * `rails --version`
 * `hub create` : create a new github repo (need the gem hub to be installed)
