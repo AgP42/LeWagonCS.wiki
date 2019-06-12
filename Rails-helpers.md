@@ -3,11 +3,11 @@
 # Helpers
 ## links
 > Sortcut Sublim : lt + tab
-### simple links
+### simple links (GET)
 * `<%= link_to ANCHOR_TEXT, ANCHOR_URL %>`
 * Links : `<%= link_to "Know more about us", about_path %>` 
 
-### Delete
+### delete
 * `<%= link_to "Delete", restaurant_path(restaurant),`
       `method: :delete,`
       `data: { confirm: "Are you sure?" } %>`
