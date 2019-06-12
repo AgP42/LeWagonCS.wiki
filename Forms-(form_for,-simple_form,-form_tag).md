@@ -31,3 +31,27 @@ form_for with bootstrap :
 
 ## simple_form
 * `<%= simple_form_for [@restaurant, @review] do |f| %>` Va renvoyer un HTTP request POST `restaurant_reviews_path`
+
+# Grab the datas on the controller
+```
+# app/controllers/restaurants_controller.rb
+class RestaurantsController < ApplicationController
+  def create
+    @restaurant = Restaurant.new(restaurant_params)
+    @restaurant.save
+  end
+
+  def update
+    @restaurant = Restaurant.find(params[:id])
+    @restaurant.update(restaurant_params)
+  end
+
+  private
+
+  def restaurant_params
+    # *Strong params*: You need to *whitelist* what can be updated by the user
+    # Never trust user data!
+    params.require(:restaurant).permit(:name, :address)
+  end
+end
+```
