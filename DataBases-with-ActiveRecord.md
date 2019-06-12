@@ -6,7 +6,12 @@
   * [without model](DataBases-with-ActiveRecord#new-table-without-model)
   * [join table](DataBases-with-ActiveRecord#create-a-join-table)
 * [Table modification](DataBases-with-ActiveRecord#table-modifications)
-  * [add column](DataBases-with-ActiveRecord#add-column-to-an-existing-table)
+  * [add column](DataBases-with-ActiveRecord#add-column)
+  * [delete column](DataBases-with-ActiveRecord#delete-a-column)
+  * [change column name](DataBases-with-ActiveRecord#change-a-column-name)
+  * [rename table](DataBases-with-ActiveRecord#rename_table)
+  * [add references (normal and polymorphics)](DataBases-with-ActiveRecord#add-references-existing-column)
+* [drop table](DataBases-with-ActiveRecord#drop-table)
 * [DB commands](DataBases-with-ActiveRecord#db-commands-)
 
 # Links
@@ -67,7 +72,7 @@ and then update the migration file as before
 ## Create a join table
 * `rails generate migration CreateJoinTableCabpoolLocality cabpool locality`
 # Table modifications
-## Add column to an existing table
+## Add column
 * `rails generate migration AddEmailToUsers email:string` --> va générer direct avec la ligne pour la nouvelle column
 sinon : 
 * `rails g migration AddStuffToUsers` : Va créer une nouvelle migration pour la table users
