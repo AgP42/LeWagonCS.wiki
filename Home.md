@@ -3,6 +3,7 @@ Lecture done :
 2. Models & CRUD
 3. Advanced Routing
 4. Front End
+5. Hosting & Image Upload
 
 This website and this associated wifi intend to be my main cheat sheet after Le Wagon bootcamp. 
 
@@ -25,10 +26,10 @@ Here are the main structure as planed today :
   * Routing --> done
   * DataBases with Active record --> done
   * Forms (Simple_form, form_for, form_tag) --> started
-  * images
+  * images --> done
   * pundit
   * Overview of rails helper --> started
-  * Seed and Faker
+  * Seed and Faker --> started
   * cookies
   * Search
   * selection of JS npm packages
