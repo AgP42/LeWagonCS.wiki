@@ -1,5 +1,9 @@
 # Content on this page
 [Link](DataBases-with-ActiveRecord#link)
+[Create a DB with empty schema](DataBases-with-ActiveRecord#create-a-db-with-empty-schema)
+[Create a new table](DataBases-with-ActiveRecord#create-a-new-table)
+[Table modification](DataBases-with-ActiveRecord#table-modifications)
+[DB commands](DataBases-with-ActiveRecord#db-commands-)
 
 # Link
 [Article Medium](https://medium.com/forest-admin/rails-migrations-tricks-guide-code-cheatsheet-included-dca935354f22)
