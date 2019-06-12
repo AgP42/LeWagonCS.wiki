@@ -3,6 +3,7 @@
 
 [Devise multiuser](https://github.com/plataformatec/devise/wiki/How-to-Setup-Multiple-Devise-User-Models)
 # Multiuser tricks
+## devise_group
 * `devise_group :client, contains: [:nurse, :user]` => to be written in any controller
 
 Full example [source](https://www.rubydoc.info/github/plataformatec/devise/Devise%2FControllers%2FHelpers%2FClassMethods:devise_group):
@@ -19,4 +20,14 @@ Use:
   before_action :authenticate_blogger!              # Redirects unless either a user or an admin are authenticated
   before_action ->{ authenticate_blogger! :admin }  # Redirects to the admin login page
   current_blogger :user                             # Preferably returns a User if one is signed in
+```
+## devise with pundit
+to overwrite pundit "user" with another uther than "current_user", do (on the controller where the `authorize xx` is requested: 
+```
+[...]
+  private
+
+  def pundit_user
+    current_nurse
+  end
 ```
