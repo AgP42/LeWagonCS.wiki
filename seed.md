@@ -1,3 +1,15 @@
+# Faker
+## Docu
+[Faker readme](https://github.com/stympy/faker/blob/master/README.md)
+## Installation
+* `gem 'faker'` on the gem file
+* `bundle install`
+
+## Usage
+* `require "faker"`
+* `first_name = Faker::Name.female_first_name`
+* `last_name = Faker::Name.last_name`
+
 # image on cloudinary from an URL
 
 ```
