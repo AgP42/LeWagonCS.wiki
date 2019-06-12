@@ -1,11 +1,11 @@
 # Content on this page
-* [Faker](seed#faker)
-* [Cleaning DB](seed#cleaning-db)
-* [Creating record on DB table](seed#creating-record-on-db-table)
-* [Image on Cloudinary from an URL](seed#image-on-cloudinary-from-an-url)
-* [Address with Geocoding](seed#address-with-geocoding)
-* [From scrapping data](seed#seed-from-scrapping-data)
-* [Full example](seed#complex-example)
+* [Faker](DB-Seed#faker)
+* [Cleaning DB](DB-Seed#cleaning-db)
+* [Creating record on DB table](DB-Seed#creating-record-on-db-table)
+* [Image on Cloudinary from an URL](DB-Seed#image-on-cloudinary-from-an-url)
+* [Address with Geocoding](DB-Seed#address-with-geocoding)
+* [From scrapping data](DB-Seed#seed-from-scrapping-data)
+* [Full example](DB-Seed#complex-example)
 
 ***
 
