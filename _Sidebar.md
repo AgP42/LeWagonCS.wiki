@@ -1,4 +1,5 @@
 * [**Home**](home)
+* [**Git & GitHub**](Git-&-GitHub)
 * Ruby On Rails
     * [**Start new Rails project**](Start-new-Rails-project)
     * [**Good Practices**](Good-practices)
@@ -11,3 +12,4 @@
     * [**Forms**](Forms-(form_for,-simple_form,-form_tag))
     * [**Images**](Image-hosting-(cloudinary))
     * [**DB Seed**](DB-Seed)
+    * [**Authentication & Devise**](Authentication-&-Devise)
