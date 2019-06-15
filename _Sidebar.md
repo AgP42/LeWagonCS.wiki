@@ -2,6 +2,7 @@
 * [**Git & GitHub**](Git-&-GitHub)
 * Ruby On Rails
     * [**Start new Rails project**](Start-new-Rails-project)
+    * [**Launch an existing Rails project**](Launch-an-existing-project)
     * [**Good Practices**](Good-practices)
     * [**Deployment on Heroku**](Deployment-on-Heroku)
     * [**DataBases with ActiveRecord**](DataBases-with-ActiveRecord)
