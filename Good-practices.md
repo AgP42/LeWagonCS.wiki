@@ -30,10 +30,14 @@ end
 3. `touch .env`
 4. `echo '.env*' >> .gitignore`
 5. check that the .env file has been ignored : `git status`, the .env file shouldn't be on the list. If not : redo line 4.
-6. git add .
-7. git commit -m "Add dotenv - Protect my secret data in .env file"
+6. `git add .`
+7. `git commit -m "Add dotenv - Protect my secret data in .env file"`
 
-8. add your secret keys on the .env file : `CLOUDINARY_URL=cloudinary://298522699261255:Qa1ZfO4syfbOC-***********************8`
+8. add your secret keys on the .env file : 
+```
+CLOUDINARY_URL=cloudinary://298522699261255:Qa1ZfO4syfbOC-***********************8
+MAPBOX_API_KEY=pk.eyJ1IjoiZ29vZ2xlaGVpbSIsImEiOiJjanY4MnB4d3QwMm9wNDZtbWN6cmg2YTdkIn0.qbqY3aINb8g8mcNsJkXflw
+```
 
 In production : 
 * `heroku config:set CLOUDINARY_URL=cloudinary://166....`
