@@ -36,7 +36,7 @@ end
 8. add your secret keys on the .env file : 
 ```
 CLOUDINARY_URL=cloudinary://298522699261255:Qa1ZfO4syfbOC-***********************8
-MAPBOX_API_KEY=pk.eyJ1IjoiZ29vZ2xlaGVpbSIsImEiOiJjanY4MnB4d3QwMm9wNDZtbWN6cmg2YTdkIn0.qbqY3aINb8g8mcNsJkXflw
+MAPBOX_API_KEY=pk.eyJ1I********************************w
 ```
 
 In production : 
