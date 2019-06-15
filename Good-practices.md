@@ -25,14 +25,15 @@ class RestaurantsController < ApplicationController
 end
 ```
 # .env file for secret keys
-1. gemfile, add : `gem 'dotenv-rails', groups: [:development, :test]` and run `bundle install`
-2. `touch .env`
-3. `echo '.env*' >> .gitignore`
-4. check that the .env file has been ignored : `git status`, the .env file shouldn't be on the list
-5. git add .
-6. git commit -m "Add dotenv - Protect my secret data in .env file"
+1. create a new branch for that : `git checkout -b envfile`
+2. gemfile, add : `gem 'dotenv-rails', groups: [:development, :test]` and run `bundle install`
+3. `touch .env`
+4. `echo '.env*' >> .gitignore`
+5. check that the .env file has been ignored : `git status`, the .env file shouldn't be on the list
+6. git add .
+7. git commit -m "Add dotenv - Protect my secret data in .env file"
 
-7. add your secret keys on the .env file : `CLOUDINARY_URL=cloudinary://298522699261255:Qa1ZfO4syfbOC-***********************8`
+8. add your secret keys on the .env file : `CLOUDINARY_URL=cloudinary://298522699261255:Qa1ZfO4syfbOC-***********************8`
 
 In production : 
 * `heroku config:set CLOUDINARY_URL=cloudinary://166....`
