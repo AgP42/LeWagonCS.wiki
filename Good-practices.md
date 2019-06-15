@@ -29,7 +29,7 @@ end
 2. gemfile, add : `gem 'dotenv-rails', groups: [:development, :test]` and run `bundle install`
 3. `touch .env`
 4. `echo '.env*' >> .gitignore`
-5. check that the .env file has been ignored : `git status`, the .env file shouldn't be on the list
+5. check that the .env file has been ignored : `git status`, the .env file shouldn't be on the list. If not : redo line 4.
 6. git add .
 7. git commit -m "Add dotenv - Protect my secret data in .env file"
 
