@@ -1,6 +1,7 @@
 # Forms
 
 ## simple_form
+Documentation : [http://simple-form.plataformatec.com.br/](http://simple-form.plataformatec.com.br/)
 > Perfect when we have an associated model and an easy form based on that model. Need an instance of a class
 ```
 # app/views/reviews/new.html.erb
@@ -28,6 +29,14 @@ simple_form manage itself the validation error, but if we want to display them a
   <!-- [...] all the fields -->
 <% end %>
 ```
+It is also possible to define the header with less magic : 
+```
+<%= simple_form_for(resource, as: resource_name, url: confirmation_path(resource_name), html: { method: :post }) do |f| %>
+```
+
+```
+<%= simple_form_for(resource, as: resource_name, url: password_path(resource_name), html: { method: :put }) do |f| %>
+```
 
 # Grab the datas on the controller
 ```
@@ -52,6 +61,9 @@ class RestaurantsController < ApplicationController
   end
 end
 ```
+## form_tag
+Docu officielle Form_tag and form_for : [https://guides.rubyonrails.org/form_helpers.html](https://guides.rubyonrails.org/form_helpers.html)
+> `form_tag` is the most basic form, it send a POST by default
 ## form_for
 > Less "magic" but allow more configuration. Need an instance of a class as simple_form
 
@@ -88,3 +100,4 @@ form_for with bootstrap :
 <% end %>
 ```
 > Bonne pratique : definir la form dans un partial qui sera appelée pour new et edit via `<%= render 'form', restaurant: @restaurant %>`
+
