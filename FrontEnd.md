@@ -1,5 +1,7 @@
 # Link
 [Front end lecture](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F04-Rails-mister-cocktail#source)
+
+[My Front End Cheat Sheet](https://agp42.github.io/LeWagonCS/frontend.html)
 # Files structures
 ```
 .
