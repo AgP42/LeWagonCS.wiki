@@ -22,7 +22,7 @@ Basics commands on the terminal :
 Here are the main structure as planed today :
 * Ruby On Rails
   * Start a new projet --> done
-  * singular or plural ?
+  * singular or plural ? --> done
   * Deployment on Heroku --> done
   * Routing --> done
   * DataBases with Active record --> done
