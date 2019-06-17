@@ -1,3 +1,7 @@
+* [simple_form](#simple_form)
+* [form_tag](#form_tag)
+* [form_for](#form_for)
+
 # Forms
 
 ## simple_form
