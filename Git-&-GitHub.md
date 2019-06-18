@@ -13,7 +13,7 @@
 | ------- | ----------- |
 | `git status` | Check status |
 | `git add [file-name.txt]` | Add a file to the staging area |
-| `git add -A` | Add all new and changed files to the staging area |
+| `git add -A` or `git add .` | Add all new and changed files to the staging area |
 | `git commit -m "[commit message]"` | Commit changes |
 | `git rm -r [file-name.txt]` | Remove a file (or folder) |
 
@@ -57,3 +57,17 @@
 | `git log --summary` | View changes (detailed) |
 | `git diff` | Preview changes between current status and last commit |
 | `git diff [source branch] [target branch]` | Preview changes before merging |
+
+### Workflow repository ext
+1. Fork le repository ext (via la web interface)
+2. cloner en local (git clone xxxxx, lien dans l’interface web)
+3. Creer une branche en local
+4. faire les modifs qu’on veut puis faire un/des commits
+5. faire un push (dans notre fork)
+6. faire une pull request (de la branche!) sur le repository externe
+7. attendre les commentaires et l’acceptation du merge
+
+### Hébergement par GitHub
+* https://agp42.github.io/nom_du_repo
+
+
