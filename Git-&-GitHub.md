@@ -21,9 +21,9 @@
 
 | Command | Description |
 | ------- | ----------- |
-| `git branch` | List branches (the asterisk denotes the current branch) |
+| `git branch` | List local branches (the asterisk denotes the current branch) |
 | `git branch -a` | List all branches (local and remote) |
-| `git branch [branch name]` | Create a new branch |
+| `git branch [branch name]` | Create a new branch, but don't switch to it |
 | `git branch -d [branch name]` | Delete a branch |
 | `git push origin --delete [branch name]` | Delete a remote branch |
 | `git checkout -b [branch name]` | Create a new branch and switch to it |
@@ -55,17 +55,5 @@
 | ------- | ----------- |
 | `git log` | View changes |
 | `git log --summary` | View changes (detailed) |
+| `git diff` | Preview changes between current status and last commit |
 | `git diff [source branch] [target branch]` | Preview changes before merging |
-
-# Branch
-* `git checkout -b nom_branche` : cree une nouvelle branche et y va
-* `git checkout master` : va sur la branche master
-* `git branch nom_branche` : créé une nouvelle branche (sans y aller)
-* `git checkout nom_branche` : va sur la branche
-* `git branch` : voir toutes les branches locales
-* `git branch -a` : voir toutes les branches locales et distantes
-# Afficher des infos/diffs
-* `git log` : donne l’historique (version longue)
-* `git diff nom_fichier` : donne les diff entre le fichier courant et le dernier commit
-* `git diff` : donne tous les écarts entre état courant et dernier commit. Pour quitter l’éditeur (il s’agit de less) « q »
-
