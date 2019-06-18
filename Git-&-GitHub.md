@@ -1,23 +1,71 @@
 [Git collaboration (second part of the lecture)](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F06-Airbnb-Devise#source)
 
-# Initialiser un folder
-* Aller dans un dossier et `git init`
-* `Rail create` initialise deja le dossier
-# Commandes principales
-* `git status` : donne l’état du repository : quelle branche, quels fichiers suivis ou non, quels fichiers modifiés
-* `git add .` : ajoute tous les fichiers pour le prochain commit. Ou `git add nom_fichier` pour le faire un à un
-* `git commit -m "commentaire de mon commit"` : commit sur la branche actuelle
-* `git push origin nom_branche` : push la branche actuelle sur github (=origin)
+### Getting & Creating Projects
+
+| Command | Description |
+| ------- | ----------- |
+| `git init` | Initialize a local Git repository (Rails already init the folder) |
+| `git clone ssh://git@github.com/[username]/[repository-name].git` | Create a local copy of a remote repository |
+
+### Basic Snapshotting
+
+| Command | Description |
+| ------- | ----------- |
+| `git status` | Check status |
+| `git add [file-name.txt]` | Add a file to the staging area |
+| `git add -A` | Add all new and changed files to the staging area |
+| `git commit -m "[commit message]"` | Commit changes |
+| `git rm -r [file-name.txt]` | Remove a file (or folder) |
+
+### Branching & Merging
+
+| Command | Description |
+| ------- | ----------- |
+| `git branch` | List branches (the asterisk denotes the current branch) |
+| `git branch -a` | List all branches (local and remote) |
+| `git branch [branch name]` | Create a new branch |
+| `git branch -d [branch name]` | Delete a branch |
+| `git push origin --delete [branch name]` | Delete a remote branch |
+| `git checkout -b [branch name]` | Create a new branch and switch to it |
+| `git checkout -b [branch name] origin/[branch name]` | Clone a remote branch and switch to it |
+| `git checkout [branch name]` | Switch to a branch |
+| `git checkout -` | Switch to the branch last checked out |
+| `git checkout -- [file-name.txt]` | Discard changes to a file |
+| `git merge [branch name]` | Merge a branch into the active branch |
+| `git merge [source branch] [target branch]` | Merge a branch into a target branch |
+| `git stash` | Stash changes in a dirty working directory |
+| `git stash clear` | Remove all stashed entries |
+
+### Sharing & Updating Projects
+
+| Command | Description |
+| ------- | ----------- |
+| `git push origin [branch name]` | Push a branch to your remote repository |
+| `git push -u origin [branch name]` | Push changes to remote repository (and remember the branch) |
+| `git push` | Push changes to remote repository (remembered branch) |
+| `git push origin --delete [branch name]` | Delete a remote branch |
+| `git pull` | Update local repository to the newest commit |
+| `git pull origin [branch name]` | Pull changes from remote repository |
+| `git remote add origin ssh://git@github.com/[username]/[repository-name].git` | Add a remote repository |
+| `git remote set-url origin ssh://git@github.com/[username]/[repository-name].git` | Set a repository's origin branch to SSH |
+
+### Inspection & Comparison
+
+| Command | Description |
+| ------- | ----------- |
+| `git log` | View changes |
+| `git log --summary` | View changes (detailed) |
+| `git diff [source branch] [target branch]` | Preview changes before merging |
+
 # Branch
 * `git checkout -b nom_branche` : cree une nouvelle branche et y va
 * `git checkout master` : va sur la branche master
-
 * `git branch nom_branche` : créé une nouvelle branche (sans y aller)
 * `git checkout nom_branche` : va sur la branche
-
-* `git branch` : voir toutes les branches
+* `git branch` : voir toutes les branches locales
+* `git branch -a` : voir toutes les branches locales et distantes
 # Afficher des infos/diffs
 * `git log` : donne l’historique (version longue)
 * `git diff nom_fichier` : donne les diff entre le fichier courant et le dernier commit
 * `git diff` : donne tous les écarts entre état courant et dernier commit. Pour quitter l’éditeur (il s’agit de less) « q »
-* 
+
