@@ -56,28 +56,28 @@ On this doc :
 
 * On the controller :
   ```
-    @markers = @nurse.districts.map do |nurse_district|
-      {
-        lat: nurse_district.latitude,
-        lng: nurse_district.longitude,
-        radius: nurse_district.radius,
-        # infoWindow: render_to_string(partial: "infowindow", locals: { name: nurse_district.name })
-      }
-    end
+  @markers = @nurse.districts.map do |nurse_district|
+    {
+      lat: nurse_district.latitude,
+      lng: nurse_district.longitude,
+      radius: nurse_district.radius,
+      # infoWindow: render_to_string(partial: "infowindow", locals: { name: nurse_district.name })
+    }
+  end
   ```
 
 * The associated javascript :
-```
-const initMapbox = () => {
-  if (mapElement) {
-    const map = buildMap();
-    const markers = JSON.parse(mapElement.dataset.markers);
-  //  addMarkersToMap(map, markers);
-    fitMapToMarkers(map, markers); // <-- this line to add
-    drawCirclesAroundMarkers(map, markers);
-  }
-};
-```
+  ```
+  const initMapbox = () => {
+    if (mapElement) {
+      const map = buildMap();
+      const markers = JSON.parse(mapElement.dataset.markers);
+    //  addMarkersToMap(map, markers);
+      fitMapToMarkers(map, markers); // <-- this line to add
+      drawCirclesAroundMarkers(map, markers);
+    }
+  };
+  ```
 * The new function to have circles :
 ```
 const drawCirclesAroundMarkers = (map, markers) => {
@@ -118,7 +118,8 @@ const drawCirclesAroundMarkers = (map, markers) => {
 };
 ```
 * And the function to be able to have a circle radius moving with the map zoom :
-```
-const metersToPixelsAtMaxZoom = (meters, latitude) =>
-  meters / 0.075 / Math.cos(latitude * Math.PI / 180)
-```
+  ```
+  const metersToPixelsAtMaxZoom = (meters, latitude) =>
+    meters / 0.075 / Math.cos(latitude * Math.PI / 180)
+ ```
+> Full file : [init_mapbox.js](https://github.com/googleheim/mymidwife/blob/master/app/javascript/plugins/init_mapbox.js)
