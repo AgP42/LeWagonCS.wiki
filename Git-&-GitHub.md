@@ -10,6 +10,7 @@ On this page :
 * [Sharing & updating projects](Git-&-GitHub#sharing--updating-projects)
 * [Inspection & Comparison](Git-&-GitHub#inspection--comparison)
 * [Workflow Repository Extérier](Git-&-GitHub#workflow-repository-ext)
+* [Hebergement par Github](Git-&-GitHub#h%C3%A9bergement-par-github)
 ---
 
 > NEVER WORK ON MASTER
