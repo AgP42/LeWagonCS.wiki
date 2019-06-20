@@ -3,7 +3,7 @@ On this page :
 * [Getting and creating projects](Git-&-GitHub#getting--creating-projects)
 * [Basic Snapshotting](https://github.com/AgP42/LeWagonCS/wiki/Git-&-GitHub#basic-snapshotting)
   * [Update from Github](Git-&-GitHub#update-from-github-every-morning-or-each-known-update)
-  * [Merge master on a branch](https://Git-&-GitHub#merge-an-up-to-date-master-to-local-on-going-branch)
+  * [Merge master on a branch](Git-&-GitHub#merge-an-up-to-date-master-to-local-on-going-branch)
   * [Local working flow](Git-&-GitHub#local-working-flow)
 * [Branching & Merging](Git-&-GitHub#branching--merging)
   * [In case of merge conflict](Git-&-GitHub#in-case-of-merge-conflict)
