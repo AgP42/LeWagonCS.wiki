@@ -4,12 +4,12 @@ Address input autocomplete with Algolia Places, end of [Geocoding & Mapbox lectu
 
 # Address autocomplete
 1. Add the package and create the file :
-```
+```console
 yarn add places.js
 touch app/javascript/plugins/init_autocomplete.js
 ```
 2. Add the autocomplete JS, looking for the HTML id `user_address` :
-```
+```js
 // app/javascript/plugins/init_autocomplete.js
 import places from 'places.js';
 
@@ -25,7 +25,7 @@ export { initAutocomplete };
 3. Include it on the webpack file :+1: 
 
 On the javascript/packs/application.js file (the one that is loaded by webpack) : 
-```
+```js
 import { initAutocomplete } from '../plugins/init_autocomplete';
 initAutocomplete();
 ```
