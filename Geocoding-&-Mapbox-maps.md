@@ -121,5 +121,6 @@ const drawCirclesAroundMarkers = (map, markers) => {
   ```
   const metersToPixelsAtMaxZoom = (meters, latitude) =>
     meters / 0.075 / Math.cos(latitude * Math.PI / 180)
- ```
+  ```
+
 > Full file : [init_mapbox.js](https://github.com/googleheim/mymidwife/blob/master/app/javascript/plugins/init_mapbox.js)
