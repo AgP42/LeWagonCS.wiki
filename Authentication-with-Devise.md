@@ -9,7 +9,7 @@
 * `devise_group :client, contains: [:nurse, :user]` => to be written in any controller
 
 Full example [source](https://www.rubydoc.info/github/plataformatec/devise/Devise%2FControllers%2FHelpers%2FClassMethods:devise_group):
-``` 
+```ruby 
 devise_group :blogger, contains: [:user, :admin]
 
 Generated methods:
@@ -25,7 +25,7 @@ Use:
 ```
 ## devise with pundit
 to overwrite pundit "user" with another uther than "current_user", do (on the controller where the `authorize xx` is requested: 
-```
+```ruby
 [...]
   private
 
