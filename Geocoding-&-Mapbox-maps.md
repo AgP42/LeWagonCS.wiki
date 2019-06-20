@@ -30,7 +30,8 @@ On this doc :
 * configuring multiple services
 * error handling
 
-# Search using geocoder
+# Geocoder
+### Search using geocoder
 * `Flat.near('Tour Eiffel', 10)`      # venues within 10 km of Tour Eiffel
 * `Flat.near([40.71, 100.23], 20)`    # venues within 20 km of a point
 * `obj.distance_to([43.9,-98.6])`  # distance from obj(that is geocoded) to point [43.9,-98.6]
@@ -50,4 +51,74 @@ On this doc :
   => "United States"
   ```
 
+# Mapbox for map display
+### Adding circles on a mapbox-gl !
 
+* On the controller :
+  ```
+    @markers = @nurse.districts.map do |nurse_district|
+      {
+        lat: nurse_district.latitude,
+        lng: nurse_district.longitude,
+        radius: nurse_district.radius,
+        # infoWindow: render_to_string(partial: "infowindow", locals: { name: nurse_district.name })
+      }
+    end
+  ```
+
+* The associated javascript :
+```
+const initMapbox = () => {
+  if (mapElement) {
+    const map = buildMap();
+    const markers = JSON.parse(mapElement.dataset.markers);
+  //  addMarkersToMap(map, markers);
+    fitMapToMarkers(map, markers); // <-- this line to add
+    drawCirclesAroundMarkers(map, markers);
+  }
+};
+```
+* The new function to have circles :
+```
+const drawCirclesAroundMarkers = (map, markers) => {
+  markers.forEach((marker) => {
+    map.on('style.load', function() {
+      map.addSource(`circle${marker.lat}`, {
+        "type": "geojson",
+        "data": {
+          "type": "FeatureCollection",
+          "features": [{
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [ marker.lng, marker.lat]
+            }
+          }]
+        }
+      });
+
+      map.addLayer({
+        "id": `circle${marker.lat}`,
+        "type": "circle",
+        "source": `circle${marker.lat}`,
+        "paint": {
+          "circle-radius": {
+            stops: [
+              [0, 0],
+              [20, metersToPixelsAtMaxZoom(marker.radius, marker.lat)]
+            ],
+            base: 2
+          },
+          "circle-color": "#cc33ff",
+          "circle-opacity": 0.6
+        }
+      });
+    });
+  });
+};
+```
+* And the function to be able to have a circle radius moving with the map zoom :
+```
+const metersToPixelsAtMaxZoom = (meters, latitude) =>
+  meters / 0.075 / Math.cos(latitude * Math.PI / 180)
+```
