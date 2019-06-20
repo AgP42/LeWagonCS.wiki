@@ -19,9 +19,11 @@ See lecture for :
   * map design
   * heroku
 * Address input autocomplete with Algolia Places
+---
 
 [Mapbox-gl documentation](https://docs.mapbox.com/mapbox-gl-js/api/)
 
+---
 [Geocoder documentation](https://github.com/alexreisner/geocoder#basic-search)
 
 On this doc : 
@@ -29,7 +31,7 @@ On this doc :
 * Reverse geocoding (give lat/long and get an address)
 * configuring multiple services
 * error handling
-
+---
 # Geocoder
 ### Search using geocoder
 * `Flat.near('Tour Eiffel', 10)`      # venues within 10 km of Tour Eiffel
