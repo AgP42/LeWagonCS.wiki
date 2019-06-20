@@ -1,3 +1,5 @@
+> L'authentification permet de logger des utilisateurs et de restreindre l'accès par méthode entieres d'un controlleur.
+
 # Link
 [Authentication & Devise Lecture](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F06-Airbnb-Devise#source)
 
