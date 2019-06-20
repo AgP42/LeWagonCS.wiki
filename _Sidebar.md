@@ -18,4 +18,5 @@
     * [**Authorization with Pundit**](Authorization-with-Pundit)
 * Frontend & Javascript
     * [**FrontEnd**](FrontEnd)
-    * [**Geocoding, Mapbox maps and Address autocomplete**](Geocoding-&-Mapbox-maps)
+    * [**Geocoding & Mapbox maps**](Geocoding-&-Mapbox-maps)
+    * [**Address autocomplete**](Address-autocomplete)
