@@ -55,6 +55,7 @@ On this doc :
 
 # Mapbox
 ### Remove zoom at page load
+1. Init the map with a realistic centrer and `zoom: 8` (à ajuster selon le besoin)
 ```js
 const buildMap = () => {
   mapboxgl.accessToken = mapElement.dataset.mapboxApiKey;
@@ -66,7 +67,14 @@ const buildMap = () => {
   });
 };
 ```
-> Centrer sur une zone réaliste et `zoom: 8` (à ajuster selon le besoin)
+2. adjust the fitMapToMarkers
+```js
+const fitMapToMarkers = (map, markers) => {
+  const bounds = new mapboxgl.LngLatBounds();
+  markers.forEach(marker => bounds.extend([ marker.lng, marker.lat ]));
+  map.fitBounds(bounds, { padding: 70, maxZoom: 9 });
+};
+```
 ### Adding circles on a mapbox-gl !
 * On the controller :
   ```ruby
