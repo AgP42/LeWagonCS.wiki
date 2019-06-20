@@ -24,7 +24,7 @@ This is included already if you created the project with the minimal template, o
 * Bootstrap : `yarn add bootstrap` `yarn add jquery popper.js`
 * Simple_form, font-awesome and autoprefixer : 
   * ajouter dans le gemfile : 
-   ```
+   ```ruby
    # Gemfile
    gem 'autoprefixer-rails'
    gem 'font-awesome-sass', '~> 5.6.1'
@@ -34,7 +34,7 @@ This is included already if you created the project with the minimal template, o
 * SCSS : `mv app/assets/stylesheets/application.css app/assets/stylesheets/application.scss`
 * Bootstrap in scss : in /* app/assets/stylesheets/application.scss */ : `@import "bootstrap/scss/bootstrap";`
 * Le wagon stylesheet : 
-   ```
+   ```bash
    rm -rf app/assets/stylesheets
    curl -L https://github.com/lewagon/rails-stylesheets/archive/master.zip > stylesheets.zip
    unzip stylesheets.zip -d app/assets && rm -f stylesheets.zip && rm -f app/assets/rails-stylesheets-master/README.md
@@ -62,7 +62,7 @@ This is included already if you created the project with the minimal template, o
 > if no type given : "String"
 
 It will generate the following migration : 
-```
+```ruby
 # db/migrate/YYYYMMDDHHMMSS_create_restaurants.rb
 class CreateRestaurants < ActiveRecord::Migration[5.1]
   def change
