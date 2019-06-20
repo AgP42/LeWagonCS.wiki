@@ -5,7 +5,7 @@
 
 > Validation are triggered by `create`, `create!`, `save`, save!, `update`, `update!`
 
-```
+```ruby
 # app/models/restaurant.rb
 class Restaurant < ApplicationRecord
   validates :name, uniqueness: true, presence: true
@@ -15,7 +15,7 @@ end
 ```
 > If validation fails, the .save will return false. 
 This has to be managed on the controller
-```
+```ruby
 # app/controllers/restaurants_controller.rb
 class RestaurantsController < ApplicationController
   def create
