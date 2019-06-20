@@ -40,7 +40,7 @@
 > Create the project with Le Wagon minital template, or do it manually, check the page [Start-new-Rails-project](Start-new-Rails-project)
 
 To enable Bootstrap responsiveness:
-```
+```html
 <!-- app/views/layouts/application.html.erb -->
 
 <!DOCTYPE html>
@@ -56,7 +56,7 @@ To enable Bootstrap responsiveness:
 # scss
 ## SCSS variables
 > You can now define graphic variables 🚀
-```
+```css
 // Defining a variable
 $gray: #F4F4F4;
 $spacer: 8px;
@@ -71,7 +71,7 @@ body {
 ```
 ## SCSS nesting
 > don't do more than 1 level
-```
+```css
 .banner {
   background: red;
   h1 {
@@ -80,7 +80,7 @@ body {
 }
 ```
 ## SCSS chaining
-```
+```css
 a {
   color: grey;
   &:hover {
@@ -89,7 +89,7 @@ a {
 }
 ```
 ## images in scss
-```
+```css
 /* app/assets/stylesheets/_logo.scss */
 
 .logo {
