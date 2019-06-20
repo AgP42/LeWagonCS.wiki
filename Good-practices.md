@@ -1,5 +1,5 @@
 # before_action
-```
+```ruby
 # app/controllers/restaurants_controller.rb
 class RestaurantsController < ApplicationController
   before_action :set_restaurant, only: [:show, :edit, :update, :destroy]
@@ -34,7 +34,7 @@ end
 7. `git commit -m "Add dotenv - Protect my secret data in .env file"`
 
 8. add your secret keys on the .env file : 
-```
+```ruby
 CLOUDINARY_URL=cloudinary://298522699261255:Qa1ZfO4syfbOC-***********************8
 MAPBOX_API_KEY=pk.eyJ1I********************************w
 ```
