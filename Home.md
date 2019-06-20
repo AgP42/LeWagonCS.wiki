@@ -6,7 +6,7 @@ Lecture done :
 5. Hosting & Image Upload
 6. Authentication & Devise
 7. Authorization & Pundit
-8. Geocoding (en cours)
+8. Geocoding
 
 This website and this associated file intend to be my main cheat sheet after Le Wagon bootcamp. 
 
@@ -25,24 +25,12 @@ Basics commands on the terminal :
 
 Here are the main structure as planed today :
 * Ruby On Rails
-  * Start a new projet --> done
-  * singular or plural ? --> done
-  * Deployment on Heroku --> done
-  * Routing --> done
-  * DataBases with Active record --> done
   * Forms (Simple_form, form_for, form_tag) --> started
-  * images --> done
-  * pundit --> done (light)
   * Overview of rails helper --> started
-  * Seed and Faker --> done
   * cookies
   * Search
   * selection of JS npm packages
   * Selection of Rails Gem packages
-  * Sweet alert 2
   * date picker and calendar
-  * Address autocompletion --> done
   * Chat with active cable
-  * devise with multi user --> done
   * AJAX
-  * Mapbox --> done
