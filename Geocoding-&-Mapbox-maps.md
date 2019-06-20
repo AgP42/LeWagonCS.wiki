@@ -10,7 +10,7 @@ See lecture for :
 * geocoder : 
   * gem installation
   * configuration
-  * DB migration (also [here](DataBases-with-ActiveRecord#add-geocoding-to-a-model-flats-here))
+  * DB migration ([see also here](DataBases-with-ActiveRecord#add-geocoding-to-a-model-flats-here))
   * model update to geocode automatically when an address is saved on the db)
 * Mapbox : 
   * access tokens (to store on the `.env` file)
@@ -18,7 +18,7 @@ See lecture for :
   * **search on the map**
   * map design
   * heroku
-* Address input autocomplete with Algolia Places
+* Address input autocomplete with Algolia Places ([see also here](Address-autocomplete))
 ---
 
 [Mapbox-gl documentation](https://docs.mapbox.com/mapbox-gl-js/api/)
@@ -53,9 +53,21 @@ On this doc :
   => "United States"
   ```
 
-# Mapbox for map display
+# Mapbox
+### Remove zoom at page load
+```js
+const buildMap = () => {
+  mapboxgl.accessToken = mapElement.dataset.mapboxApiKey;
+  return new mapboxgl.Map({
+    container: 'map',
+    style: 'mapbox://styles/mapbox/streets-v10',
+    center: [13.365783, 52.529846],
+    zoom: 8
+  });
+};
+```
+> Centrer sur une zone réaliste et `zoom: 8` (à ajuster selon le besoin)
 ### Adding circles on a mapbox-gl !
-
 * On the controller :
   ```ruby
   @markers = @nurse.districts.map do |nurse_district|
