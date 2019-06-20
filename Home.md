@@ -31,6 +31,6 @@ Here are the main structure as planed today :
   * Search
   * selection of JS npm packages
   * Selection of Rails Gem packages
-  * date picker and calendar
+  * date picker and calendar --> to finish
   * Chat with active cable
   * AJAX
