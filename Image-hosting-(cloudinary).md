@@ -7,7 +7,7 @@
 
 # Display cloudinary images
 ## as an image
-```
+```ruby
 <!-- app/views/articles/index.html.erb -->
 <%= cl_image_tag("THE_IMAGE_ID_FROM_LIBRARY",
       width: 400, height: 300, crop: :fill) %>
@@ -20,11 +20,14 @@
 ```
 [crop modes](http://cloudinary.com/documentation/image_transformations#crop_modes): scale, fit, fill, limit, pad, crop.
 ## as a background image
-```
+```ruby
 <div class="card"
   style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.2)),
          url('<%= cl_image_path @article.photo, height: 300, width: 400, crop: :fill %>')">
-  ```
+```
 
 # Display image from assets
-`<%= image_tag "logo.png", alt: "Le Wagon", width: 200 %>` --> to display images located on the assets/images
+> to display images located on the assets/images
+```ruby
+<%= image_tag "logo.png", alt: "Le Wagon", width: 200 %>
+``` 
