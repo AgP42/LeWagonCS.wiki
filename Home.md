@@ -5,6 +5,7 @@ Lecture done :
 4. Front End
 5. Hosting & Image Upload
 6. Authentication & Devise
+7. Authorization & Pundit (en cours)
 
 This website and this associated file intend to be my main cheat sheet after Le Wagon bootcamp. 
 
