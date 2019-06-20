@@ -45,7 +45,7 @@ On this doc :
 
   `results.first.address => "Hôtel de Ville, 75004 Paris, France"`
 * You can also look up the location of an IP addresses:
-  ```
+  ```ruby
   results = Geocoder.search("172.56.21.89")
   results.first.coordinates
   => [30.267153, -97.7430608]
@@ -57,7 +57,7 @@ On this doc :
 ### Adding circles on a mapbox-gl !
 
 * On the controller :
-  ```
+  ```ruby
   @markers = @nurse.districts.map do |nurse_district|
     {
       lat: nurse_district.latitude,
@@ -69,7 +69,7 @@ On this doc :
   ```
 
 * The associated javascript :
-  ```
+  ```js
   const initMapbox = () => {
     if (mapElement) {
       const map = buildMap();
@@ -81,7 +81,7 @@ On this doc :
   };
   ```
 * The new function to have circles :
-```
+```js
 const drawCirclesAroundMarkers = (map, markers) => {
   markers.forEach((marker) => {
     map.on('style.load', function() {
@@ -120,7 +120,7 @@ const drawCirclesAroundMarkers = (map, markers) => {
 };
 ```
 * And the function to be able to have a circle radius moving with the map zoom :
-  ```
+  ```js
   const metersToPixelsAtMaxZoom = (meters, latitude) =>
     meters / 0.075 / Math.cos(latitude * Math.PI / 180)
   ```
