@@ -12,6 +12,8 @@ This website and this associated file intend to be my main cheat sheet after Le 
 
 [Le Wagon Cheat Sheet](https://agp42.github.io/LeWagonCS/main.html)
 
+[Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
+
 Basics commands on the terminal : 
 * `rails console` or `rails c`, quit with `exit`
 * `rails console --sandbox` --> any change done on the DB will be rollback at exit
