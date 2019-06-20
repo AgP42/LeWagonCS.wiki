@@ -16,4 +16,4 @@
     * [**DB Seed**](DB-Seed)
     * [**Authentication with Devise**](Authentication-with-Devise)
     * [**Authorization with Pundit**](Authorization-with-Pundit)
-    * [**Geocoding & Mapbox maps**](Geocoding-&-Mapbox-maps)
+    * [**Geocoding, Mapbox maps and Address autocomplete**](Geocoding-&-Mapbox-maps)
