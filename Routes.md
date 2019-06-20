@@ -28,7 +28,7 @@ will generate :
 > On the same controller, for a selection list of the same element
 
 > Access in : `GET /restaurants/top`
-```
+```ruby
 Rails.application.routes.draw do
   resources :restaurants do
     collection do                       # collection => no restaurant id in URL
@@ -38,7 +38,7 @@ Rails.application.routes.draw do
 end
 ```
 And in the controller itself : 
-```
+```ruby
 def top
   @restaurants = Restaurant.where(stars: 5)
 end
@@ -48,7 +48,7 @@ end
 > On the same controller, details about an element, for example the chef on each restaurant
 
 > Access in : `GET /restaurants/42/chef`
-```
+```ruby
 Rails.application.routes.draw do
   resources :restaurants do
     member do                             # member => restaurant id in URL
@@ -58,7 +58,7 @@ Rails.application.routes.draw do
 end
 ```
 And in the controller itself : 
-```
+```ruby
 def chef
   @restaurant = Restaurant.find(params[:id])
   @chef_name = @restaurant.chef
@@ -73,7 +73,7 @@ end
 > Access in `GET /restaurants/42/reviews/new`
 > or `POST /restaurants/42/reviews`
 
-```
+```ruby
 Rails.application.routes.draw do
   resources :restaurants do
     resources :reviews, only: [ :new, :create ]
@@ -83,7 +83,7 @@ end
 ## Namespaced routing
 > To have 2 controllers with the same name but for different users (admin or nurse/parent)
 
-```
+```ruby
 Rails.application.routes.draw do
   namespace :admin do
     resources :restaurants, only: [:index]
