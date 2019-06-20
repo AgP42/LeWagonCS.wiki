@@ -1,19 +1,33 @@
+On this page : 
+* [Links](Git-&-GitHub#links)
+* [Getting and creating projects](Git-&-GitHub#getting--creating-projects)
+* [Basic Snapshotting](https://github.com/AgP42/LeWagonCS/wiki/Git-&-GitHub#basic-snapshotting)
+  * [Update from Github](Git-&-GitHub#update-from-github-every-morning-or-each-known-update)
+  * [Merge master on a branch](https://Git-&-GitHub#merge-an-up-to-date-master-to-local-on-going-branch)
+  * [Local working flow](Git-&-GitHub#local-working-flow)
+* [Branching & Merging](Git-&-GitHub#branching--merging)
+  * [In case of merge conflict](Git-&-GitHub#in-case-of-merge-conflict)
+* [Sharing & updating projects](Git-&-GitHub#sharing--updating-projects)
+* [Inspection & Comparison](Git-&-GitHub#inspection--comparison)
+* [Workflow Repository Extérier](Git-&-GitHub#workflow-repository-ext)
+---
+
 > NEVER WORK ON MASTER
 
 > Always make sure git status is clean before `pull`, `checkout` or `merge`.
 
-### Links
+## Links
 [Git collaboration (second part of the lecture)](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F06-Airbnb-Devise#source)
 
-### Getting & Creating Projects
+## Getting & Creating Projects
 
 | Command | Description |
 | ------- | ----------- |
 | `git init` | Initialize a local Git repository (Rails already init the folder) |
 | `git clone ssh://git@github.com/[username]/[repository-name].git` | Create a local copy of a remote repository |
 
-### Basic Snapshotting
-#### Update from Github (every morning or each known update)
+## Basic Snapshotting
+### Update from Github (every morning or each known update)
 | Command | Description |
 | ------- | ----------- |
 | `git checkout [branch name]` | Switch to a branch |
@@ -22,7 +36,7 @@
 | `yarn install` | Install new npm packages |
 | `rails db:migrate` | Migrate the DB if any changes occurs |
 
-#### Merge an up-to-date master to local on-going branch
+### Merge an up-to-date master to local on-going branch
 > To have an up-to-date local branch
 
 | Command | Description |
@@ -31,7 +45,7 @@
 | `git checkout [branch name]` | Switch to the on-going branch |
 | `git merge master` | Merge master branch into the active branch |
 
-#### Local working flow
+### Local working flow
 | Command | Description |
 | ------- | ----------- |
 | `git checkout -b [branch name]` | Create a new branch and switch to it |
@@ -42,7 +56,7 @@
 | **`git commit -m "[commit message]"`** | Commit changes |
 | **`git push origin [branch name]`** | Push a branch to your remote repository |
 
-### Branching & Merging
+## Branching & Merging
 
 | Command | Description |
 | ------- | ----------- |
@@ -82,7 +96,7 @@
 
 > or : solve conflict on github interface !
 
-### Sharing & Updating Projects
+## Sharing & Updating Projects
 
 | Command | Description |
 | ------- | ----------- |
@@ -95,7 +109,7 @@
 | `git remote add origin ssh://git@github.com/[username]/[repository-name].git` | Add a remote repository |
 | `git remote set-url origin ssh://git@github.com/[username]/[repository-name].git` | Set a repository's origin branch to SSH |
 
-### Inspection & Comparison
+## Inspection & Comparison
 
 | Command | Description |
 | ------- | ----------- |
@@ -104,7 +118,7 @@
 | `git diff` | Preview changes between current status and last commit |
 | `git diff [source branch] [target branch]` | Preview changes before merging |
 
-### Workflow repository ext
+## Workflow repository ext
 1. Fork le repository ext (via la web interface)
 2. cloner en local (git clone xxxxx, lien dans l’interface web)
 3. Creer une branche en local
@@ -113,7 +127,7 @@
 6. faire une pull request (de la branche!) sur le repository externe
 7. attendre les commentaires et l’acceptation du merge
 
-### Hébergement par GitHub
+## Hébergement par GitHub
 * https://agp42.github.io/nom_du_repo
 
 
