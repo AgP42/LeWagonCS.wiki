@@ -23,14 +23,14 @@
 
 # Cleaning DB
 > Start by the tables that references the others
-```
+```ruby
 NurseLanguage.destroy_all --> join table first
 Language.destroy_all
 Nurse.destroy_all
 ```
 # Creating record on DB table
 ## Basics
-```
+```ruby
 puts 'Creating an Admin User...'
 User.create!(email: 'admin@example.com', password: 'topsecret', password_confirmation: 'topsecret', first_name: "Agathe", last_name: "Richard-Cristin", due_date: DateTime.new(2019,12,26), address: "Raumerstrasse 11, 10437 Berlin")
 ```
@@ -39,7 +39,7 @@ User.create!(email: 'admin@example.com', password: 'topsecret', password_confirm
 
 `Language.create!(name: "French")`
 ## Random number of time
-```
+```ruby
 rand(1..3).times do
   NurseLanguage.create!(nurse: nurse, language: Language.find(Language.first.id + rand(5)))
 end
@@ -51,7 +51,7 @@ end
 
 # Image on cloudinary from an URL
 
-```
+```ruby
 url = "http://static.giantbomb.com/uploads/original/9/99864/2419866-nes_console_set.png"
 article = Article.new(title: 'NES', body: "A great console")
 article.remote_photo_url = url
@@ -68,7 +68,7 @@ article.save
 # Seed from scrapping data
 > Download them locally first to avoid several call and be faster : `curl https://....... > db/site.html
 
-```
+```ruby
 require 'open-uri' # no gem to add
 require 'nokogiri' # no gem to add
 
@@ -96,7 +96,7 @@ html_doc.search('.hebamme').each do |element|
 end
 ```
 # Complex example
-```
+```ruby
 require "faker"
 
 puts 'Seed without any real data'
