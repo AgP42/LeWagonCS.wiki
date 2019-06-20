@@ -37,7 +37,7 @@
 
 Then : check the migration file generated, it should looks like : 
 
-```
+```ruby
 class CreateNurses < ActiveRecord::Migration[5.2]
   def change
     create_table :nurses do |t|
@@ -54,7 +54,7 @@ class CreateNurses < ActiveRecord::Migration[5.2]
 end
 ```
 or with references : 
-```
+```ruby
 class CreateRequests < ActiveRecord::Migration[5.2]
   def change
     create_table :requests do |t|
@@ -81,7 +81,7 @@ sinon :
 * `rails g migration AddStuffToUsers` : Va créer une nouvelle migration pour la table users
 
 then manually edit the file : 
-```
+```ruby
 class AddStuffToUsers < ActiveRecord::Migration[5.2]
   def change
     add_column :users, :first_name, :string
@@ -102,7 +102,7 @@ ou
 
 ## Change a column name
 * `rails g migration ChangeColumnName`
-```
+```ruby
 class ChangeColumnName < ActiveRecord::Migration
   def change
     rename_column :table_name, :old_column, :new_column
@@ -110,7 +110,7 @@ class ChangeColumnName < ActiveRecord::Migration
 end
 ```
 ## rename_table
-```
+```ruby
 class ChangeNursesToNursesOld < ActiveRecord::Migration[5.2]
   def change
     rename_table :nurses, :nurses_old
@@ -119,7 +119,7 @@ end
 ```
 ## add references (existing column)
 ### normal references
-```
+```ruby
 class AddNurseToLanguageNurses < ActiveRecord::Migration[5.2]
   def change
     add_reference :nurse_languages, :nurse, foreign_key: true
@@ -130,7 +130,7 @@ end
 > Polymorphic references allow to reference one OR another table_id. To do so, 2 fields are added : type and id
 
 > example here : On the table "messages", the "author" can be a "user" or a "nurse"
-```
+```ruby
 class AddAuthorToMessages < ActiveRecord::Migration[5.2]
   def change
     add_reference :messages, :author, polymorphic: true, index: true
@@ -138,25 +138,25 @@ class AddAuthorToMessages < ActiveRecord::Migration[5.2]
 end
 ```
 Result on the schema (table "messages") : 
-```
+```ruby
     t.index ["author_type", "author_id"], name: "index_messages_on_author_type_and_author_id"
     t.index ["request_id"], name: "index_messages_on_request_id"
 ```
 And on the models : 
 * message : 
-   ```
+   ```ruby
    belongs_to :request
    belongs_to :author, polymorphic: true`
    ```
 * user AND nurse : 
-   ```
+   ```ruby
    has_many :requests
    has_many :messages, through: :requests
    has_many :messages, :as => :author
    ```
 
 # Drop table
-```
+```ruby
 class DropOldNurses < ActiveRecord::Migration[5.2]
   def change
     drop_table :old_nurses
