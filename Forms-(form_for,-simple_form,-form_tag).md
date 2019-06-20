@@ -7,7 +7,7 @@
 ## simple_form
 Documentation : [http://simple-form.plataformatec.com.br/](http://simple-form.plataformatec.com.br/)
 > Perfect when we have an associated model and an easy form based on that model. Need an instance of a class
-```
+```ruby
 # app/views/reviews/new.html.erb
 <%= simple_form_for [@restaurant, @review] do |f| %>
   <%= f.input :content %>
@@ -17,7 +17,7 @@ Documentation : [http://simple-form.plataformatec.com.br/](http://simple-form.pl
 > Va renvoyer un HTTP request POST `restaurant_reviews_path`
 
 simple_form manage itself the validation error, but if we want to display them anyway : 
-```
+```ruby
 <!-- app/views/restaurants/_form.html.erb -->
 <%= simple_form_for(@restaurant) do |f| %>
   <% if @restaurant.errors.any? %>
@@ -34,16 +34,16 @@ simple_form manage itself the validation error, but if we want to display them a
 <% end %>
 ```
 It is also possible to define the header with less magic : 
-```
+```ruby
 <%= simple_form_for(resource, as: resource_name, url: confirmation_path(resource_name), html: { method: :post }) do |f| %>
 ```
 
-```
+```ruby
 <%= simple_form_for(resource, as: resource_name, url: password_path(resource_name), html: { method: :put }) do |f| %>
 ```
 
 # Grab the datas on the controller
-```
+```ruby
 # app/controllers/restaurants_controller.rb
 class RestaurantsController < ApplicationController
   def create
@@ -72,13 +72,13 @@ Docu officielle Form_tag and form_for : [https://guides.rubyonrails.org/form_hel
 > Less "magic" but allow more configuration. Need an instance of a class as simple_form
 
 > send a POST by default
-```
+```ruby
 Helper 	                                HTTP request
 `form_for(@review)` 	                POST **`reviews_path`**
 `form_for([@restaurant, @review])` 	POST **`restaurant_reviews_path`**
 ```
 
-```
+```ruby
 <%= form_for(@restaurant) do |f| %>
   <%= f.label :name %>
   <%= f.text_field :name %>
@@ -88,7 +88,7 @@ Helper 	                                HTTP request
 <% end %>
 ```
 form_for with bootstrap : 
-```
+```ruby
 <%= form_for(@restaurant) do |f| %>
   <div class="form-group">
     <%= f.label :name %>
