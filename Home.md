@@ -5,7 +5,8 @@ Lecture done :
 4. Front End
 5. Hosting & Image Upload
 6. Authentication & Devise
-7. Authorization & Pundit (en cours)
+7. Authorization & Pundit
+8. Geocoding (en cours)
 
 This website and this associated file intend to be my main cheat sheet after Le Wagon bootcamp. 
 
@@ -29,7 +30,7 @@ Here are the main structure as planed today :
   * DataBases with Active record --> done
   * Forms (Simple_form, form_for, form_tag) --> started
   * images --> done
-  * pundit
+  * pundit --> done (light)
   * Overview of rails helper --> started
   * Seed and Faker --> done
   * cookies
