@@ -11,7 +11,7 @@ Voir le cours pour le setup initial
 # Tricks si multiuser (devise)
 
 Pour changer le "user" dans la policy, appliquer dans le controlleur d'appel : 
-  ```
+  ```ruby
   private
 
   def pundit_user
