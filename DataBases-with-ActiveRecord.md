@@ -7,6 +7,7 @@
   * [join table](DataBases-with-ActiveRecord#create-a-join-table)
 * [Table modification](DataBases-with-ActiveRecord#table-modifications)
   * [add column](DataBases-with-ActiveRecord#add-column)
+     * [Add geocoding to an existing model](#add-geocoding-to-a-model-flats-here)
   * [delete column](DataBases-with-ActiveRecord#delete-a-column)
   * [change column name](DataBases-with-ActiveRecord#change-a-column-name)
   * [rename table](DataBases-with-ActiveRecord#rename_table)
@@ -91,6 +92,9 @@ class AddStuffToUsers < ActiveRecord::Migration[5.2]
   end
 end
 ```
+### Add geocoding to a model (Flats here)
+* `rails g migration AddCoordinatesTo*Flats* latitude:float longitude:float`
+* `rails db:migrate`
 ## Delete a column 
 * `rails generate migration RemoveFieldNameFromTableName field_name:datatype`
 ou
