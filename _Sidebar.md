@@ -20,3 +20,4 @@
     * [**FrontEnd**](FrontEnd)
     * [**Geocoding & Mapbox maps**](Geocoding-&-Mapbox-maps)
     * [**Address autocomplete**](Address-autocomplete)
+    * [**SweetAlert2 (pop-up)**](SweetAlert2)
