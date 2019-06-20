@@ -1,3 +1,7 @@
+> NEVER WORK ON MASTER
+
+> Always make sure git status is clean before `pull`, `checkout` or `merge`.
+
 ### Links
 [Git collaboration (second part of the lecture)](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F06-Airbnb-Devise#source)
 
@@ -9,14 +13,34 @@
 | `git clone ssh://git@github.com/[username]/[repository-name].git` | Create a local copy of a remote repository |
 
 ### Basic Snapshotting
+#### Update from Github (every morning or each known update)
+| Command | Description |
+| ------- | ----------- |
+| `git checkout [branch name]` | Switch to a branch |
+| **`git pull`** | Update local repository to the newest commit |
+| `bundle install` | Install new gems |
+| `yarn install` | Install new npm packages |
+| `rails db:migrate` | Migrate the DB if any changes occurs |
+
+#### Merge an up-to-date master to local on-going branch
+> To have an up-to-date local branch
 
 | Command | Description |
 | ------- | ----------- |
-| `git status` | Check status |
+| **`git status`** | Check status (MAKE SURE IT IS CLEAN |
+| `git checkout [branch name]` | Switch to the on-going branch |
+| `git merge master` | Merge master branch into the active branch |
+
+#### Local working flow
+| Command | Description |
+| ------- | ----------- |
+| `git checkout -b [branch name]` | Create a new branch and switch to it |
+| **`git status`** | Check status |
 | `git add [file-name.txt]` | Add a file to the staging area |
-| `git add -A` or `git add .` | Add all new and changed files to the staging area |
-| `git commit -m "[commit message]"` | Commit changes |
 | `git rm -r [file-name.txt]` | Remove a file (or folder) |
+| `git add -A` or **`git add .`** | Add all new and changed files to the staging area |
+| **`git commit -m "[commit message]"`** | Commit changes |
+| **`git push origin [branch name]`** | Push a branch to your remote repository |
 
 ### Branching & Merging
 
@@ -36,6 +60,27 @@
 | `git merge [source branch] [target branch]` | Merge a branch into a target branch |
 | `git stash` | Stash changes in a dirty working directory |
 | `git stash clear` | Remove all stashed entries |
+
+### In case of merge conflict
+> command line : 
+
+* `git status` # ⚠️ ⚠️ ⚠️ Make sure it's clean before proceeding
+* `git checkout master`
+* `git pull origin master`         # pull the latest changes
+* `git checkout unmergeable-branch` # switch back to your branch
+* `git merge master`                # merge the new changes from master into your branch
+
+ 😱 Conflicts will appear. It's normal!
+
+ 👌 Open sublime and solve conflicts (locate them with cmd + shift + f `<<<<<`)
+
+ When solved, we need to finish the merge :
+
+* `git add .`                           # add the files in conflict
+* `git commit --no-edit`                # commit using the default commit message
+* `git push origin unmergeable-branch`  # push our branch again
+
+> or : solve conflict on github interface !
 
 ### Sharing & Updating Projects
 
