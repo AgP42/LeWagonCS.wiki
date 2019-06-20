@@ -14,5 +14,5 @@
     * [**Forms**](Forms-(form_for,-simple_form,-form_tag))
     * [**Images**](Image-hosting-(cloudinary))
     * [**DB Seed**](DB-Seed)
-    * [**Authentication with Devise**](Authentication-&-Devise)
+    * [**Authentication with Devise**](Authentication-with-Devise)
     * [**Authorization with Pundit**](Authorization-with-Pundit)
