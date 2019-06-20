@@ -37,10 +37,10 @@ Here are the main structure as planed today :
   * Search
   * selection of JS npm packages
   * Selection of Rails Gem packages
-* How To
   * Sweet alert 2
-  * Address autocompletion
+  * date picker and calendar
+  * Address autocompletion --> done
   * Chat with active cable
   * devise with multi user --> done
   * AJAX
-  * Mapbox
+  * Mapbox --> done
