@@ -1,19 +1,21 @@
 * [**Home**](home)
 * [**Git & GitHub**](Git-&-GitHub)
-* Ruby On Rails
+* Ruby On Rails General
     * [**Start new Rails project**](Start-new-Rails-project)
     * [**Launch an existing Rails project**](Launch-an-existing-project)
     * [**Good Practices**](Good-practices)
     * [**Conventions over configurations**](Conventions-over-configurations)
     * [**Deployment on Heroku**](Deployment-on-Heroku)
-    * [**DataBases with ActiveRecord**](DataBases-with-ActiveRecord)
+* Backend :
     * [**Routes**](Routes)
+    * [**DataBases with ActiveRecord**](DataBases-with-ActiveRecord)
+    * [**DB Seed**](DB-Seed)
     * [**Model Data Validation**](Model-data-validation)
     * [**Rails helpers**](Rails-helpers)
-    * [**FrontEnd**](FrontEnd)
     * [**Forms**](Forms-(form_for,-simple_form,-form_tag))
     * [**Images**](Image-hosting-(cloudinary))
-    * [**DB Seed**](DB-Seed)
     * [**Authentication with Devise**](Authentication-with-Devise)
     * [**Authorization with Pundit**](Authorization-with-Pundit)
+* Frontend & Javascript
+    * [**FrontEnd**](FrontEnd)
     * [**Geocoding, Mapbox maps and Address autocomplete**](Geocoding-&-Mapbox-maps)
