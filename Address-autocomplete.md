@@ -22,7 +22,7 @@ const initAutocomplete = () => {
 
 export { initAutocomplete };
 ```
-3. Include it on the webpack file :+1: 
+3. Include it on the webpack file : 
 
 On the javascript/packs/application.js file (the one that is loaded by webpack) : 
 ```js
