@@ -16,3 +16,4 @@
     * [**DB Seed**](DB-Seed)
     * [**Authentication with Devise**](Authentication-with-Devise)
     * [**Authorization with Pundit**](Authorization-with-Pundit)
+    * [**Geocoding**](Geocoding)
