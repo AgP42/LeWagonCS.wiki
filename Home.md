@@ -1,4 +1,4 @@
-Lecture done : 
+Lectures done : 
 1. Routing, controllers & Views
 2. Models & CRUD
 3. Advanced Routing
@@ -7,12 +7,12 @@ Lecture done :
 6. Authentication & Devise
 7. Authorization & Pundit
 8. Geocoding
+9. Search
+Edit this wiki : [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
 
 This website and this associated file intend to be my main cheat sheet after Le Wagon bootcamp. 
 
 [Le Wagon Cheat Sheet](https://agp42.github.io/LeWagonCS/main.html)
-
-[Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
 
 Basics commands on the terminal : 
 * `rails console` or `rails c`, quit with `exit`
@@ -28,7 +28,6 @@ Here are the main structure as planed today :
   * Forms (Simple_form, form_for, form_tag) --> started
   * Overview of rails helper --> started
   * cookies
-  * Search
   * selection of JS npm packages
   * Selection of Rails Gem packages
   * Chat with active cable
