@@ -1,4 +1,4 @@
-# Content on this page
+Content on this page :
 * [Faker](DB-Seed#faker)
 * [Cleaning DB](DB-Seed#cleaning-db)
 * [Creating record on DB table](DB-Seed#creating-record-on-db-table)
