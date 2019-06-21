@@ -8,7 +8,8 @@ Lectures done :
 7. Authorization & Pundit
 8. Geocoding
 9. Search
-Edit this wiki : [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
+
+> Edit this wiki : [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
 
 This website and this associated file intend to be my main cheat sheet after Le Wagon bootcamp. 
 
