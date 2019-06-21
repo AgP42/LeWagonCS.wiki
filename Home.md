@@ -42,6 +42,7 @@ Links :
 
 * `Kaminari` or `will_paginate` : add pages number on big list
 
+***
 
 Here are the main structure as planed today :
 * Ruby On Rails
