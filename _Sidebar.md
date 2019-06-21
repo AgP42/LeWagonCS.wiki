@@ -16,6 +16,7 @@
     * [**Images**](Image-hosting-(cloudinary))
     * [**Authentication with Devise**](Authentication-with-Devise)
     * [**Authorization with Pundit**](Authorization-with-Pundit)
+    * [**Search**](Search)
 * Frontend & Javascript
     * [**FrontEnd**](FrontEnd)
     * [**Geocoding & Mapbox maps**](Geocoding-&-Mapbox-maps)
