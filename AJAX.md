@@ -12,6 +12,12 @@ Content on this page :
 [AJAX lecture](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F10-Airbnb-Ajax-in-Rails#source)
 
 # How to
+> Always the same flow : 
+> 1. configure (if needed)
+> 2. define the request on the view as "remote" (simple_form, button_to, link_to, ...)
+> 3. update the controller to redirect to js or html
+> 4. define the javascript (on the view) to be executed to update the DOM
+
 ## Add a review (POST request by `simple_form`)
 1. **configure** the form for ajax : 
 ```ruby
