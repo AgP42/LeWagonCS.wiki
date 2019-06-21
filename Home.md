@@ -1,4 +1,11 @@
-Lectures done : 
+Lectures not detailed here : 
+
+11. [Payment & Stripe](https://kitt.lewagon.com/knowledge/lectures/06-Projects%2F01-Pundit)
+12. [ Building an API](https://kitt.lewagon.com/knowledge/lectures/06-Projects%2F02-i18n)
+13. [Background Jobs & Sidekiq](https://kitt.lewagon.com/knowledge/lectures/06-Projects%2F03-Advanced-Admin)
+15. [Testing in Rails](https://kitt.lewagon.com/knowledge/lectures/06-Projects%2F05-Build-an-API#source)
+
+Lectures done: 
 1. Routing, controllers & Views
 2. Models & CRUD
 3. Advanced Routing
@@ -9,6 +16,9 @@ Lectures done :
 8. Geocoding
 9. Search
 10. AJAX
+
+To be done : 
+14. [Mailing](https://kitt.lewagon.com/knowledge/lectures/06-Projects%2F04-Background-jobs)
 
 > Edit this wiki : [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
 
