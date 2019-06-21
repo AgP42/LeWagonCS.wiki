@@ -23,6 +23,11 @@ will generate :
 
 * Limiter à certaines : `resources :restaurants, only: [:create, :index, :destroy]`
 
+* root : 
+```ruby
+root to: 'pages#home'
+```
+
 # Advanced routes
 ## Collection
 > On the same controller, for a selection list of the same element
