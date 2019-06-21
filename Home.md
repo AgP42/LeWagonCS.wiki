@@ -8,6 +8,7 @@ Lectures done :
 7. Authorization & Pundit
 8. Geocoding
 9. Search
+10. AJAX
 
 > Edit this wiki : [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
 
@@ -32,4 +33,3 @@ Here are the main structure as planed today :
   * selection of JS npm packages
   * Selection of Rails Gem packages
   * Chat with active cable
-  * AJAX
