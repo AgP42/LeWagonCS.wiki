@@ -75,7 +75,7 @@ end
     end
   ```
 
-# by date or period of time
+# By date or period of time
 ## example mymidwive
    ```ruby
     @ava_nurses = []
@@ -86,3 +86,45 @@ end
       end
     end
    ```
+# Use model `scope`
+> to create a collection according to one field value
+
+On the model :
+  ```ruby 
+  scope :pendings, -> { where(status: 'pending') }
+  scope :rejects, -> { where(status: 'rejected') }
+  scope :accepts, -> { where(status: 'accepted') }
+  scope :by_user, ->(a_user) { where(user: a_user) }
+  ```
+And to use them : 
+  ```ruby
+  def index
+    @pending_requests = current_user.requests.pendings
+    @accepted_requests = current_user.requests.accepts
+    @rejected_requests = current_user.requests.rejects
+  end
+  ```
+# Mix several search criterias
+> When we have several arrays with results :
+* [2, 3, 4] & [3, 4, 5] => [3, 4] (Intersection)
+* [2, 3, 4] | [3, 4, 5] => [2, 3, 4, 5] (Union)
+* [2, 3, 4] - [3, 4, 5] => [2, 5] (Difference)
+
+## example mymidwife
+> we wanted all nurses that are available AND working on the area AND matching languages and specialties, BUT not the one already requested
+   ```ruby
+   @match_nurses1 = @ava_nurses & @near_nurses & @languages_nurses & @specialties_nurses
+   @match_nurses = @match_nurses1.reject do |nurse|
+      nurse.requested_by_user?(current_user)
+    end
+   ```
+to use the `requested_by_user? method, on the Nurse model : 
+  ```ruby
+  def requested_by_user?(a_user)
+    requests.by_user(a_user).any?
+  end
+  ```
+and on the model, define a scope : 
+  ```ruby 
+  scope :by_user, ->(a_user) { where(user: a_user) }
+  ```
