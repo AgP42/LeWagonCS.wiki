@@ -20,7 +20,13 @@ flatpickr(".datepicker", {
 ```js
 import "../plugins/flatpickr";
 ```
-3. On the views file, on the field to add the date picker, add a class `datepicker` (or the same with an ID instead
+3. On the views file, on the field to add the date picker, add a class `datepicker` (or the same with an ID instead)
+Example with simple_form :
+```ruby
+<%= f.input :due_date, as: :string,
+             input_html: {class: "datepicker"},
+             required: true %>
+```
 
 # Yearly calendar
 ### Links
