@@ -1,3 +1,17 @@
+Content on this page :
+* [Link](Search#link)
+* [Search in text](Search#search-in-text)
+  * [Complex using GEMs](Search#complexe-search-using-specifics-gem)
+  * [Basic](Search#basic-search)
+    * [Full correspondance (1 word)](Search#full-correspondance-search-of-1-word)
+    * [partial-and-case-insensitive-match (1 word)](Search#partial-and-case-insensitive-match-search-of-1-word)
+* [Address with Geocoding](DB-Seed#address-with-geocoding)
+* [From scrapping data](DB-Seed#seed-from-scrapping-data)
+* [From YML file](DB-Seed#seed-from-yml-file)
+* [Full example](DB-Seed#complex-example)
+
+***
+
 # Link 
 [Search lecture](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F09-Airbnb-SMTP#source)
 
@@ -42,7 +56,7 @@ sql_query = " \
 > but @@ is only for full name, "super" will not return "superman"
 
 # By location
-See [Geocoding-&-Mapbox-maps](Geocoding-&-Mapbox-maps)
+See also search by geocoder [search-using-geocoder](Geocoding-&-Mapbox-maps#search-using-geocoder)
 
 ## Example on monaleasing : 
 ```ruby
