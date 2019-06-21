@@ -68,6 +68,18 @@ end
 ## form_tag
 Docu officielle Form_tag and form_for : [https://guides.rubyonrails.org/form_helpers.html](https://guides.rubyonrails.org/form_helpers.html)
 > `form_tag` is the most basic form, it send a POST by default
+
+example with a get request (search field) : 
+```ruby
+<%= form_tag movies_path, method: :get do %>
+  <%= text_field_tag :query,
+    params[:query],
+    class: "form-control",
+    placeholder: "Find a movie"
+  %>
+<% end %>
+```
+
 ## form_for
 > Less "magic" but allow more configuration. Need an instance of a class as simple_form
 
