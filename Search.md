@@ -2,8 +2,11 @@
 [Search lecture](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F09-Airbnb-SMTP#source)
 
 # Search in text
+## Complexe search using specifics gem
+see the lecture !
+## Basic search
 ### Full correspondance (search of 1 word)
->  the `params[:query]` must be exactely the same than `title` to be selected
+>  the `params[:query]` must be exactly the same than `title` to be selected
 ```ruby
 @movies = Movie.where(title: params[:query])
 ```
@@ -37,3 +40,49 @@ sql_query = " \
 @movies = Movie.joins(:director).where(sql_query, query: "%#{params[:query]}%")
 ```
 > but @@ is only for full name, "super" will not return "superman"
+
+# By location
+See [Geocoding-&-Mapbox-maps](Geocoding-&-Mapbox-maps)
+
+## Example on monaleasing : 
+```ruby
+  def search_by_location(location, radius)
+    radius = 5 if radius == ""
+
+    profiles_by_location = policy_scope(Profile).near("%#{location}%", radius)
+
+    artworks_filter = []
+    profiles_by_location.each do |profile|
+      profile.user.artworks.each { |e| artworks_filter << e }
+    end
+
+    return artworks_filter
+end
+```
+
+## Example on mymidwive (user address is included into nurse working area) :
+  ```ruby
+    @near_nurses = []
+    @nurses.each do |nurse|
+      nurse_districts = nurse.districts
+      nurse_districts.each do |district|
+        district_radius = district.radius / 1000.00
+        distance = @user.distance_to([district.latitude, district.longitude])
+        if distance < district_radius
+          @near_nurses.push(nurse) unless @near_nurses.include?(nurse)
+        end
+      end
+    end
+  ```
+
+# by date or period of time
+## example mymidwive
+   ```ruby
+    @ava_nurses = []
+    Unavailability.all.each do |unav|
+      period = (unav.start_date .. unav.end_date)
+      unless period.include?(@date) # || unav.nurse.requests.user == current_user
+        @ava_nurses.push(unav.nurse)
+      end
+    end
+   ```
