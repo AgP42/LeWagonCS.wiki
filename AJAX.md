@@ -65,35 +65,76 @@ function addReview(reviewHTML) {
   refreshForm('<%= j render "reviews/form", restaurant: @restaurant, review: Review.new %>');
 <% end %>
 ```
-## delete a review (DELETE request by `link_to`)
+## toggle a button select/unselect (POST request by `button_to`)
 1. (no configuration)
-2. on the **view**, defines the link as `remote`, the button will trigger the AJAX : 
-```html
-<!-- app/views/restaurants/index.html.erb -->
-<ul>
-  <% @restaurants.each do |restaurant| %>
-    <li data-restaurant-id="<%= restaurant.id %>">
-      <%= restaurant.name %>
-      <%= link_to "Delete", restaurant, method: :delete, remote: true %>
-    </li>
-  <% end %>
-</ul>
+2. on the **views**, defines both buttons as `remote`, each button will trigger the AJAX : 
+Choice of the button to display :
+   ```erb
+   <div id="<%= nurse.id %>">
+        <% if session[:selection].nil? || session[:selection].exclude?(nurse.id.to_s) %>
+          <%= render 'btn_select', nurse: nurse  %>
+        <% else  %>
+          <%= render 'btn_unselect', nurse: nurse  %>
+        <% end %>
+      </div>
+   ```
+Both partial buttons :
+```erb
+<!-- app/views/nurses/_btn_select.html.erb -->
+
+<%= button_to "Select me!", selections_path, params: { id: nurse.id },
+:class => "btn btn-primary", nurse_select_btn: nurse.id, remote: true %>
 ```
-3. on the **controller**, destroy the element "as usual" :
+```erb
+<!-- app/views/nurses/_btn_unselect.html.erb -->
+
+<%= button_to "Unselect me!", selection_path(nurse), method: :delete,
+        :class => "btn btn-transparent",
+        :style => "border: 2px solid blue",
+        nurse_unselect_btn: nurse.id, remote: true %>
+```
+3. on the **controller**, update the create and destroy method to render or the js or the html :
 ```ruby
-# app/controllers/restaurants_controller.rb
-class RestaurantsController < ApplicationController
-  # TODO: Add the `destroy` action to the
-  #       `restaurants` resources in `config/routes.rb`
-  def destroy
-    @restaurant = Restaurant.find(params[:id])
-    @restaurant.destroy
+# app/controllers/selections_controller.rb
+def create
+    session[:selection] ||= Array.new
+    session[:selection] << params[:id]
+    @nurse = Nurse.find(params[:id])
+
+    respond_to do |format|
+      format.html { redirect_back(fallback_location: root_path) }
+      format.js  # <-- will render `app/views/reviews/create.js.erb`
+    end
+
   end
-end
+
+  def destroy
+    session[:selection].delete(params[:id])
+    @nurse = Nurse.find(params[:id])
+
+    respond_to do |format|
+      format.html { redirect_back(fallback_location: root_path) }
+      format.js  # <-- will render `app/views/reviews/destroyb`
+    end
+  end
+
 ```
 4. on the **view**, define the javascript to be executed to update the DOM
 ```js
-// app/views/restaurants/destroy.js.erb
-document.querySelector("[data-restaurant-id='<%= @restaurant.id %>']")
-  .remove();
+// app/views/selections/create.js.erb AND
+// app/views/selections/show.js.erb (duplicate the code... beurk...)
+
+function replaceBtn() {
+  console.log('<%= session[:selection] %>');
+  <% if session[:selection].nil? || session[:selection].exclude?(@nurse.id.to_s) %>
+    const btn = "<%= j render 'nurses/btn_select', nurse: @nurse  %>"
+  <% else  %>
+    const btn = "<%= j render 'nurses/btn_unselect', nurse: @nurse  %>"
+  <% end %>
+
+  const element = document.getElementById("<%= @nurse.id %>")
+  element.innerHTML = btn
+}
+
+replaceBtn();
 ```
