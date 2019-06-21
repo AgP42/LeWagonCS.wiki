@@ -12,7 +12,8 @@ Lectures not detailed here :
 15. [Testing in Rails](https://kitt.lewagon.com/knowledge/lectures/06-Projects%2F05-Build-an-API#source)
 
 To be done : 
-14. [Mailing](https://kitt.lewagon.com/knowledge/lectures/06-Projects%2F04-Background-jobs)
+* [14. Mailing](https://kitt.lewagon.com/knowledge/lectures/06-Projects%2F04-Background-jobs)
+* Chat with active cable
 
 > Edit this wiki : [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
 
@@ -43,12 +44,6 @@ Links :
 * `Kaminari` or `will_paginate` : add pages number on big list
 
 ***
-
-Here are the main structure as planed today :
-* Ruby On Rails
-  * Forms (Simple_form, form_for, form_tag) --> started
-  * Overview of rails helper --> started
-  * Chat with active cable
 
 Lectures done: 
 1. Routing, controllers & Views
