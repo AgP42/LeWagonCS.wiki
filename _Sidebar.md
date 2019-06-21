@@ -17,6 +17,7 @@
     * [**Authentication with Devise**](Authentication-with-Devise)
     * [**Authorization with Pundit**](Authorization-with-Pundit)
     * [**Search**](Search)
+    * [**Cookies**](Cookies)
 * Frontend & Javascript
     * [**FrontEnd**](FrontEnd)
     * [**Geocoding & Mapbox maps**](Geocoding-&-Mapbox-maps)
