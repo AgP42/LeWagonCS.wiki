@@ -43,3 +43,28 @@ In production :
 * `heroku config:set CLOUDINARY_URL=cloudinary://166....`
 * and check with `heroku config`
 
+# cut the views into partials
+
+* To display in one view some items according to another controller (ex: reviews on the page of a restaurant), the review must be on the `views/reviews/_show.html.erb` and called by : 
+   ```html
+    <% @restaurant.reviews.each do |review| %>
+      <%= render 'reviews/show', review: review %>
+    <% end %>
+   ```
+* Call a view from the controller : `render 'restaurants/show'`
+* Cut a simple_form in a partial : 
+```html
+<!-- app/views/restaurants/show.html.erb -->
+
+<!-- [...] -->
+
+<%= render 'reviews/form', restaurant: @restaurant, review: @review %>
+```
+And the form on the partial : 
+```html
+<!-- app/views/reviews/_form.html.erb -->
+<%= simple_form_for([ restaurant, review ]) do |form| %>
+  <%= form.input :content, as: :text %>
+  <%= form.button :submit %>
+<% end %>
+```
