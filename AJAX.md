@@ -1,3 +1,12 @@
+Content on this page :
+* [Link](AJAX#link)
+* [How to](AJAX#how-to)
+  * [Add a review (POST request through `simple_form`](AJAX#add-a-review-post-request-by-simple_form)
+  * [Delete a review (DELETE request through `link_to`](AJAX#delete-a-review-delete-request-by-link_to)
+  * [Toggle a button (POST request through `button_to`](AJAX#toggle-a-button-selectunselect-post-request-by-button_to)
+
+***
+
 # Link
 
 [AJAX lecture](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F10-Airbnb-Ajax-in-Rails#source)
