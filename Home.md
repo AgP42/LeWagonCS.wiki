@@ -39,7 +39,6 @@ Here are the main structure as planed today :
 * Ruby On Rails
   * Forms (Simple_form, form_for, form_tag) --> started
   * Overview of rails helper --> started
-  * cookies
   * selection of JS npm packages
   * Selection of Rails Gem packages
   * Chat with active cable
