@@ -3,6 +3,10 @@
 # Link
 [Authentication & Devise Lecture](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F06-Airbnb-Devise#source)
 
+# Helpers
+* `<% user_signed_in? %>` --> return true or false. Can be use with other name that "user" if multiuser
+* `<% current_user %>` --> return an instance of the user, or nil
+
 [Devise multiuser](https://github.com/plataformatec/devise/wiki/How-to-Setup-Multiple-Devise-User-Models)
 # Multiuser tricks
 ## devise_group
