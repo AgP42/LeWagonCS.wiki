@@ -4,11 +4,13 @@ Content on this page :
   * [Complex using GEMs](Search#complexe-search-using-specifics-gem)
   * [Basic](Search#basic-search)
     * [Full correspondance (1 word)](Search#full-correspondance-search-of-1-word)
-    * [partial-and-case-insensitive-match (1 word)](Search#partial-and-case-insensitive-match-search-of-1-word)
-* [Address with Geocoding](DB-Seed#address-with-geocoding)
-* [From scrapping data](DB-Seed#seed-from-scrapping-data)
-* [From YML file](DB-Seed#seed-from-yml-file)
-* [Full example](DB-Seed#complex-example)
+    * [Partial & case insensitive (1 word)](Search#partial-and-case-insensitive-match-search-of-1-word)
+    * [Multiple column and table (1 word)](Search#multiple-columns-and-table-search-or-search-of-1-word)
+    * [Multiple table (several words)](Search#multiple-words-search-on-multiple-tables)
+* [By location](Search#by-location)
+* [By date or period of time](Search#by-date-or-period-of-time)
+* [Use model `scope`](Search#use-model-scope)
+* [Mix Several Search Criterias (&, |, -)](Search#mix-several-search-criterias)
 
 ***
 
