@@ -1,3 +1,14 @@
+On this page : 
+* [Links](Routes#links)
+* [When we are lost](Routes#when-we-are-lost)
+* [Basic routes](https://github.com/AgP42/LeWagonCS/wiki/Routes#basics-routes)
+* [Advanced routes](Routes#advanced-routes)
+  * [collection](Routes#collection)
+  * [member](Routes#member)
+  * [nested resources](Routes#nested-resources)
+  * [namespaced routing](Routes#namespaced-routing)
+---
+
 # Links
 [Advanced routing Lecture](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F03-Rails-restaurant-reviews#source)
 
