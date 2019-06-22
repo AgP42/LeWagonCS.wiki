@@ -11,9 +11,6 @@ Lectures not detailed here :
 13. [Background Jobs & Sidekiq](https://kitt.lewagon.com/knowledge/lectures/06-Projects%2F03-Advanced-Admin)
 15. [Testing in Rails](https://kitt.lewagon.com/knowledge/lectures/06-Projects%2F05-Build-an-API#source)
 
-To be done : 
-* Save search params on the url
-
 > Edit this wiki : [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
 
 ***
@@ -41,18 +38,3 @@ Links :
 * [libhunt.com](libhunt.com)
 
 * `Kaminari` or `will_paginate` : add pages number on big list
-
-***
-
-Lectures done: 
-1. Routing, controllers & Views
-2. Models & CRUD
-3. Advanced Routing
-4. Front End
-5. Hosting & Image Upload
-6. Authentication & Devise
-7. Authorization & Pundit
-8. Geocoding
-9. Search
-10. AJAX
-14. Mailing
