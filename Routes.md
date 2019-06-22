@@ -106,3 +106,4 @@ Rails.application.routes.draw do
   end
 end
 ```
+# Keep data on the url
