@@ -3,6 +3,8 @@
 # Link
 [Authentication & Devise Lecture](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F06-Airbnb-Devise#source)
 
+[How To: Add :confirmable to Users](https://github.com/plataformatec/devise/wiki/How-To:-Add-:confirmable-to-Users)
+
 # Helpers
 * `<% user_signed_in? %>` --> return true or false. Can be use with other name that "user" if multiuser
 * `<% current_user %>` --> return an instance of the user, or nil
