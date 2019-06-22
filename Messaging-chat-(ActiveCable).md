@@ -12,7 +12,7 @@ Refer to the tuto for :
 3. Each event to be sent to all `client` must be broadcasted to the **channel** when they are created (done on the message model), the message can refer to a partial that contains the message view (located in views). It is possible to send such event from a background job
 4. Update the view of the **channel** when we receive a notification that a new message arrived (done in js on the show page of the channel)
 
-# How to
+# How to (single user model) - tutorial chat
 
 #### 0. Initial state
 
@@ -73,7 +73,7 @@ end
 ```
 
 #### 3. Broadcast created messages to the right channel
-```erb
+```ruby
 # app/models/message.rb
 class Message < ApplicationRecord
   after_create :broadcast_message
@@ -97,4 +97,38 @@ And the partial (that should NOT refer to current_user) :
   <%= image_tag message.user.avatar_url, class: "avatar" %>
   <div class="message-content"><%= message.content %></div>
 </div>
+```
+
+# How to (multi user model) - MyMidwife chat
+#### Structure
+* channel
+* controller :
+  * `requests` controller that centralize the chat_room
+    * `show` : display the messaging page
+  * `messages` : messages from `user`
+    * `create` : create a new message from user to nurse
+  * `nurses::messages` : messages from `nurse`
+    * `create` : create a new message from nurse to user (exactly the same content, except pundit and devise config)
+* model :
+  * `request`, has_many :messages
+  * `message` (only 1 model for both messages controller) : contains the method to broadcast messages
+* views : 
+  * `requests`/`show` : the main messaging page that also contains the js to subscribe to the channel and to display the new message **received**
+  * `nurses`/`messages`
+    * `_message.html.erb` : the partial to display a message created by an **nurse**
+    * `create.js.erb` : the ajax to add our **own** new message to the actual `request` view
+  * `messages`
+    * `_message.html.erb` : the partial to display a message created by an **user**
+    * `create.js.erb` : the ajax to add our **own** new message to the actual `request` view
+* routes : (nested and namespaced)
+```ruby
+  resources :requests, only: [:create, :destroy, :show] do
+    resources :messages, only: [ :create ]
+  end
+
+  namespace :nurses do
+    resources :requests, only: [] do
+      resources :messages, only: [:create]
+    end
+  end
 ```
