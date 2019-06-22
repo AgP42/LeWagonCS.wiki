@@ -7,6 +7,7 @@ On this page :
   * [member](Routes#member)
   * [nested resources](Routes#nested-resources)
   * [namespaced routing](Routes#namespaced-routing)
+* [Keep data on the url](Routes#keep-data-on-the-url)
 ---
 
 # Links
@@ -107,3 +108,13 @@ Rails.application.routes.draw do
 end
 ```
 # Keep data on the url
+1. On the inital controller, save the params on instances variables
+  ```ruby
+  @search_date = params[:date]
+  @search_address = params[:address]
+  ```
+2. On the view, on the link to return (or continue), add the instances variables datas
+  ```erb
+    <%= link_to "Back to search", nurses_path(date: @search_date, address: @search_address), class: "btn-third" %>
+  ```
+3. On the controller to the next page, the datas are available on `params`, as any GET or POST request
