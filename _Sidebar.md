@@ -18,6 +18,7 @@
     * [**Authorization with Pundit**](Authorization-with-Pundit)
     * [**Search**](Search)
     * [**Cookies**](Cookies)
+    * [**Mailing (transactional)**](Mailing-(transactional))
 * Frontend & Javascript
     * [**FrontEnd**](FrontEnd)
     * [**Address autocomplete**](Address-autocomplete)
