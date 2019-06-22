@@ -20,8 +20,10 @@
     * [**Cookies**](Cookies)
 * Frontend & Javascript
     * [**FrontEnd**](FrontEnd)
-    * [**Geocoding & Mapbox maps**](Geocoding-&-Mapbox-maps)
     * [**Address autocomplete**](Address-autocomplete)
     * [**SweetAlert2 (nice pop-up)**](SweetAlert2)
     * [**Date Picker & Calendar**](Date-Picker-&-Calendar)
     * [**AJAX**](AJAX)
+* Font&BackEnd
+    * [**Geocoding & Mapbox maps**](Geocoding-&-Mapbox-maps)
+    * [**Messaging/Chat (ActiveCable)**](Messaging-chat-(ActiveCable)
