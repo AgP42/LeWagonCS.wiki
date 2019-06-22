@@ -13,3 +13,6 @@
 # images
 * `<%= image_tag "logo.png", alt: "Le Wagon", width: 200 %>` --> to display images located on the assets/images
 * `<%= cl_image_tag @article.photo, height: 300, width: 400, crop: :fill %>` --> to display images located on cloudinary
+
+# date format
+* `<%= l(message.created_at, :format => :long) %>` or `short`
