@@ -31,3 +31,7 @@ Primary help topics, type "heroku help TOPIC" for more details:
   run        # run one-off commands (console, rake)
   sharing    # manage collaborators on an app
 ```
+
+# Specific deployment
+## ActionCable (messaging)
+See end of [this tuto](https://kitt.lewagon.com/knowledge/tutorials/action_cable_setup)
