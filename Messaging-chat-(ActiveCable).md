@@ -1,5 +1,6 @@
 # Link
 [Le Wagon Tuto ActionCable](https://kitt.lewagon.com/knowledge/tutorials/action_cable_setup)
+
 Refer to the tuto for : 
 * scroll the page to last message automatically
 * deploy on heroku
@@ -8,9 +9,10 @@ Refer to the tuto for :
 
 # Principle
 1. Create a **channel** to centralize the process (done in `app/channels`)
-2. Having several `client` subscribing this **channel**, they will receive a "notification" at each new event (done in js on the `show page` of the channel).
+2. Having several `client` subscribing this **channel**, they will receive a "notification" at each new event (done in js on the `show page` of the channel)
 3. Each event to be sent to all `client` must be broadcasted to the **channel** when they are created (done on the message model), the message can refer to a partial that contains the message view (located in views). It is possible to send such event from a background job
-4. Update the view of the **channel** when we receive a notification that a new message arrived (done in js on the show page of the channel)
+4. Update the view of the **channel** when we receive a notification that a new message arrived (done in js on the show page of the channel).
+(The update of our view to our own messages is just usual AJAX)
 
 # How to (single user model) - tutorial chat
 
@@ -132,3 +134,30 @@ And the partial (that should NOT refer to current_user) :
     end
   end
 ```
+* db
+  * table `requests` (messaging only available when status is accepted)
+  ```ruby
+  create_table "requests", force: :cascade do |t|
+    t.bigint "user_id"
+    t.string "status"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.bigint "nurse_id"
+    t.index ["nurse_id"], name: "index_requests_on_nurse_id"
+    t.index ["user_id"], name: "index_requests_on_user_id"
+  end
+  ``
+  * table `messages`
+> `author` is a polymorphism, meaning it can be a `user` or a `nurse`
+  ```ruby
+  create_table "messages", force: :cascade do |t|
+    t.text "content"
+    t.bigint "request_id"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.string "author_type"
+    t.bigint "author_id"
+    t.index ["author_type", "author_id"], name: "index_messages_on_author_type_and_author_id"
+    t.index ["request_id"], name: "index_messages_on_request_id"
+  end
+  ```
