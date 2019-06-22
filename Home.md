@@ -13,7 +13,6 @@ Lectures not detailed here :
 
 To be done : 
 * [14. Mailing](https://kitt.lewagon.com/knowledge/lectures/06-Projects%2F04-Background-jobs)
-* Chat with active cable
 * Save search params on the url
 
 > Edit this wiki : [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
