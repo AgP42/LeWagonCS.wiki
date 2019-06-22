@@ -14,7 +14,15 @@
 * open in your browser : `heroku open`
 * Show the app logs and keep listening : `heroku logs --tail`
 * Run the production console : `heroku run rails c`
-* Send config keys : `heroku config:set CLOUDINARY_URL=cloudinary://166....` and check with : `heroku config`, or go on their website
+
+# Send config keys 
+```zsh
+# Add environment variables from `.env`
+heroku config:set VARIABLE=value123
+```
+* `heroku config:set CLOUDINARY_URL=cloudinary://166....` 
+* check with : `heroku config`, or go on their website
+
 # Command line helper
 ```
 heroku
