@@ -9,7 +9,7 @@ On this page :
   * [In case of merge conflict](Git-&-GitHub#in-case-of-merge-conflict)
 * [Sharing & updating projects](Git-&-GitHub#sharing--updating-projects)
 * [Inspection & Comparison](Git-&-GitHub#inspection--comparison)
-* [Workflow Repository Extérier](Git-&-GitHub#workflow-repository-ext)
+* [Workflow Repository External](Git-&-GitHub#workflow-repository-ext)
 * [Hebergement par Github](Git-&-GitHub#h%C3%A9bergement-par-github)
 ---
 
