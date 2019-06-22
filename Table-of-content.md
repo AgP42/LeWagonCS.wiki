@@ -1,6 +1,19 @@
-* 
+* [**Table-of-content**](Table-of-content)
+---
 * [**Home**](home)
 * [**Git & GitHub**](Git-&-GitHub)
+  * [Links](Git-&-GitHub#links)
+  * [Getting and creating projects](Git-&-GitHub#getting--creating-projects)
+  * [Basic Snapshotting](https://github.com/AgP42/LeWagonCS/wiki/Git-&-GitHub#basic-snapshotting)
+    * [Update from Github](Git-&-GitHub#update-from-github-every-morning-or-each-known-update)
+    * [Merge master on a branch](Git-&-GitHub#merge-an-up-to-date-master-to-local-on-going-branch)
+    * [Local working flow](Git-&-GitHub#local-working-flow)
+  * [Branching & Merging](Git-&-GitHub#branching--merging)
+    * [In case of merge conflict](Git-&-GitHub#in-case-of-merge-conflict)
+  * [Sharing & updating projects](Git-&-GitHub#sharing--updating-projects)
+  * [Inspection & Comparison](Git-&-GitHub#inspection--comparison)
+  * [Workflow Repository External](Git-&-GitHub#workflow-repository-ext)
+  * [Hebergement par Github](Git-&-GitHub#h%C3%A9bergement-par-github)
 * Ruby On Rails General
     * [**Start new Rails project**](Start-new-Rails-project)
     * [**Launch an existing Rails project**](Launch-an-existing-project)
