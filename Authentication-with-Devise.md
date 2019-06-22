@@ -7,8 +7,18 @@
 * `<% user_signed_in? %>` --> return true or false. Can be use with other name that "user" if multiuser
 * `<% current_user %>` --> return an instance of the user, or nil
 
+# Multiuser
 [Devise multiuser](https://github.com/plataformatec/devise/wiki/How-to-Setup-Multiple-Devise-User-Models)
-# Multiuser tricks
+
+## routes
+```ruby
+  devise_for :users, path: 'users', controllers:
+    { sessions: "users/sessions" }
+  devise_for :nurses, path: 'nurses', controllers:
+    { sessions: "nurses/sessions", registrations: 'nurses/registrations',
+      passwords: 'nurses/passwords' }
+```
+
 ## devise_group
 * `devise_group :client, contains: [:nurse, :user]` => to be written in any controller
 
