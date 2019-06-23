@@ -34,6 +34,9 @@
       * [Init your .env file](Launch-an-existing-project#init-your-env-file-with-needed-key-if-any)
       * [Set up the DB](Launch-an-existing-project#Set-up-the-DB)
     * [**Good Practices**](Good-practices)
+      * [before_action](Good-practices#before_action)
+      * [.env file for secret keys](Good-practices#env-file-for-secret-keys)
+      * [cut the views into partials](Good-practices#cut-the-views-into-partials)
     * [**Conventions over configurations**](Conventions-over-configurations)
     * [**Deployment on Heroku**](Deployment-on-Heroku)
 * Backend :
