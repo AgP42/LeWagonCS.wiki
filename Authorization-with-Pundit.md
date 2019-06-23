@@ -5,6 +5,8 @@
 
 Voir le cours pour le setup initial
 
+[Le Wagon Cheatsheets - pundit](https://kitt.lewagon.com/knowledge/cheatsheets/pundit)
+
 # Usage
 `authorize @restaurant` : pour appeler le policy lié à la classe dont est issue l'instance `@restaurant`. Le nom de cette instance n'a pas d'importance ! `blablaresto` renverra aussi vers la policy `restaurant` aussi si c'est bien une instance de `Restaurant`. (Convention over configuration !)
 
