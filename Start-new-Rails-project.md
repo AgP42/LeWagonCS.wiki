@@ -1,4 +1,17 @@
-# Link
+On this page : 
+* [Links](Start-new-Rails-project#links)
+* [Create new projects](Start-new-Rails-project#create-new-project)
+  * [Think](Start-new-Rails-project#think-)
+  * [Init](Start-new-Rails-project#init)
+    * [Le Wagon Minimal Template](Start-new-Rails-project#le-wagon-minimal-template)
+  * [First Commit](Start-new-Rails-project#first-commit)
+  * [Create a controller](Start-new-Rails-project#create-a-controller)
+  * [Create a model](Start-new-Rails-project#create-a-model)
+  * [In case of error](Start-new-Rails-project#in-case-of-error)
+
+***
+
+# Links
 [First rails lecture](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F01-Rails-intro#source)
 
 # Create new project
