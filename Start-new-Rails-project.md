@@ -33,6 +33,9 @@ On this page :
   * New project with Le Wagon minimal template : `rails new --database=postgresql --webpack -m https://raw.githubusercontent.com/lewagon/rails-templates/master/minimal.rb CHANGE_THIS_TO_YOUR_RAILS_APP_NAME`
 
 Other Le Wagon templates : [lewagon/rails-templates](https://github.com/lewagon/rails-templates)
+
+And to update the template from Bootstrap 3 to 4 : [Tutorial Le Wagon upgrade to bootstrap 4](https://kitt.lewagon.com/knowledge/tutorials/upgrade_rails_templates_to_bootstrap_4)
+
 #### Le Wagon Minimal template
 * Bootstrap, (JS Dependency: jQuery & Popper.js)
 * Font Awesome
