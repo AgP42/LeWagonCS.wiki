@@ -4,6 +4,8 @@
 
 [Examples: https://github.com/flatpickr/flatpickr](https://github.com/flatpickr/flatpickr)
 
+[Le Wagon tutorials - flatpickr](https://kitt.lewagon.com/knowledge/tutorials/flatpickr)
+
 ### How to
 1. On javascript/plugins, create file `flatpickr.js` :
 ```js
