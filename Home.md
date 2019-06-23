@@ -31,7 +31,7 @@ What | How
 open a file in the current project   |      ctrl + p 
 paste with correct indentation       |      ctrl + shift + v
 select word or its next occurrence    |     ctrl + d
-select all occurences                  |    alt + F3
+select all occurrences                  |    alt + F3
 move a line upwards in a file           |   ctrl + shift + ↑
 move a line downwards in a file     |       ctrl + shift + ↓
 comment + uncomment lines          |        ctrl + /
@@ -49,7 +49,6 @@ reopen the last tab closed        |         ctrl + shift + t
 navigate to the tab on the right   |        Page Down
 navigate to the tab on the left     |       Page Up
 duplicate line                       |      ctrl + shift + d
-cut line                              |     ctrl + x
 
 ***
 
