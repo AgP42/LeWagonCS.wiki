@@ -1,3 +1,10 @@
+On this page:
+* [before_action](Good-practices#before_action)
+* [.env file for secret keys](Good-practices#env-file-for-secret-keys)
+* [cut the views into partials](Good-practices#cut-the-views-into-partials)
+
+***
+
 # before_action
 ```ruby
 # app/controllers/restaurants_controller.rb
