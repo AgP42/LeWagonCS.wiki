@@ -87,6 +87,7 @@ echo '.env*' >> .gitignore # if not already in .gitignore
 > A controller is always PLURIAL
 * `rails generate controller pages contact about` --> this create a controller named 'PagesController' with 2 methods : 'contact' and 'about', with the associated views and routes.  
 * `rails g controller requests index show new create edit update destroy` --> a controller with full CRUD
+* use `--skip-routes` option on your new controller to avoid the creation of the route on the router file
 
 ## Create a model
 > A model is always SINGULAR
