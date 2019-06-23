@@ -12,20 +12,27 @@ On this page :
 ***
 
 # Links
+[**Le Wagon CheatSheets - Starting a project**](https://kitt.lewagon.com/knowledge/cheatsheets/starting_a_project)
+
 [First rails lecture](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F01-Rails-intro#source)
 
 # Create new project
 ## Think !
+* That are the User stories ?
+* DataBase schema ([DB tool](https://kitt.lewagon.com/db)
+* Mockups
+* Routes
 * Model : quelles sont les infos à manipuler
 * Controller : contient toutes nos “user actions”
 * View : user interactions
-* Routeur
 ## Init
 * Go to correct folder : `cd ~/code/AgP42`
 * Create the project with one of the following method : 
   * New project with local SQLite DB :`rails new nom-du-projet --skip-active-storage`
   * New project with production PostgreSQL DB : `rails new nom-du-projet --webpack --database=postgresql` Puis il faut créer la base avec `rails db:create`
   * New project with Le Wagon minimal template : `rails new --database=postgresql --webpack -m https://raw.githubusercontent.com/lewagon/rails-templates/master/minimal.rb CHANGE_THIS_TO_YOUR_RAILS_APP_NAME`
+
+Other Le Wagon templates : [lewagon/rails-templates](https://github.com/lewagon/rails-templates)
 #### Le Wagon Minimal template
 * Bootstrap, (JS Dependency: jQuery & Popper.js)
 * Font Awesome
@@ -61,6 +68,20 @@ This is included already if you created the project with the minimal template, o
 * `hub create` (Require the gem 'hub')
 * (`git remote -v`)
 * `git push origin master`
+
+Retrieve a project (other teammates), once the project has been pushed on github
+
+All the other teammates, must retrieve the project.
+```zsh
+git clone git@github.com:username/PROJECT-NAME.git
+cd PROJECT-NAME
+
+bundle install
+yarn install
+rails db:create db:migrate
+touch .env
+echo '.env*' >> .gitignore # if not already in .gitignore
+```
 
 ## Create a controller
 > A controller is always PLURIAL
