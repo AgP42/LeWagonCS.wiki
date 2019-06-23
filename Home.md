@@ -24,6 +24,35 @@ Basics commands on the terminal :
 * Open Sublim Text on the current folder : `stt`
 
 ***
+Sublim shortcut (Linux)
+
+What | How
+--- | --- 
+open a file in the current project   |      ctrl + p 
+paste with correct indentation       |      ctrl + shift + v
+select word or its next occurrence    |     ctrl + d
+select all occurences                  |    alt + F3
+move a line upwards in a file           |   ctrl + shift + ↑
+move a line downwards in a file     |       ctrl + shift + ↓
+comment + uncomment lines          |        ctrl + /
+search in a file                    |       ctrl + f
+search in the current project        |      ctrl + shift + f
+add a package                 |             ctrl + shift + p
+add indentation                |            tab
+remove indentation              |           shift + tab
+go to the next word              |          alt + →
+go to the previous word           |         alt + ←
+go to the end of line              |        Home
+go to the beginning of line         |       End
+close the current tab                |      ctrl + w
+reopen the last tab closed        |         ctrl + shift + t
+navigate to the tab on the right   |        Page Down
+navigate to the tab on the left     |       Page Up
+duplicate line                       |      ctrl + shift + d
+cut line                              |     ctrl + x
+
+***
+
 List of NPM packages (yarn install) : 
 * `typed.js` --> display text as if typed on-going
 * `sweetalert2.js`
