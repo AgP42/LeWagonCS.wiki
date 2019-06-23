@@ -4,6 +4,10 @@
 [My Front End Cheat Sheet](https://agp42.github.io/LeWagonCS/frontend.html)
 
 [Le Wagon CheatSheets Javascript](https://kitt.lewagon.com/knowledge/cheatsheets/javascript)
+
+[Le Wagon CheatSheets Flexbox](https://kitt.lewagon.com/knowledge/cheatsheets/flexbox)
+
+[CSS tricks - FlexBox guide](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 # Files structures
 ```
 .
