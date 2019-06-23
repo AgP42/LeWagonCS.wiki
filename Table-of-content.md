@@ -37,7 +37,7 @@
       * [before_action](Good-practices#before_action)
       * [.env file for secret keys](Good-practices#env-file-for-secret-keys)
       * [cut the views into partials](Good-practices#cut-the-views-into-partials)
-    * [**Conventions over configurations**](Conventions-over-configurations)
+      * [Plural or singular ?](Good-practices#plural-or-singular-)
     * [**Deployment on Heroku**](Deployment-on-Heroku)
 * Backend :
     * [**Routes**](Routes)
