@@ -39,6 +39,12 @@
       * [cut the views into partials](Good-practices#cut-the-views-into-partials)
       * [Plural or singular ?](Good-practices#plural-or-singular-)
     * [**Deployment on Heroku**](Deployment-on-Heroku)
+      * [Links](Deployment-on-Heroku#links)
+      * [Deployment/Hosting](Deployment-on-Heroku#deploymenthosting)
+      * [Send config keys (.env)](Deployment-on-Heroku#send-config-keys)
+      * [Command line helper](Deployment-on-Heroku#command-line-helper)
+      * [Specific Deployment](Deployment-on-Heroku#specific-deployment)
+        * [ActionCable messaging](Deployment-on-Heroku#actioncable-messaging)
 * Backend :
     * [**Routes**](Routes)
     * [**DataBases with ActiveRecord**](DataBases-with-ActiveRecord)
