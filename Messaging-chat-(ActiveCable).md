@@ -7,7 +7,7 @@ Refer to the tuto for :
 
 [GitHub Repo- tuto full example](https://github.com/lewagon/action_cable_chat)
 
-# Principle
+# Overview
 1. Create a **channel** to centralize the process (done in `app/channels`)
 2. Having several `client` subscribing this **channel**, they will receive a "notification" at each new event (done in js on the `show page` of the channel)
 3. Each event to be sent to all `client` must be broadcasted to the **channel** when they are created (done on the message model), the message can refer to a partial that contains the message view (located in views). It is possible to send such event from a background job
