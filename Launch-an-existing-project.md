@@ -1,11 +1,11 @@
 On this page : 
 * [Set up your computer](Launch-an-existing-project#set-up-your-computer)
 * [Install rails on the correct version](Launch-an-existing-project#Install-rails-on-the-correct-version)
-* [Clone the project from Github](Launch-an-existing-project#think-)
-* [Install the gem](Launch-an-existing-project#init)
-* [Install the npm js package](Launch-an-existing-project)
-* [Init your .env file](Launch-an-existing-project)
-* [Set up the DB](Launch-an-existing-project)
+* [Clone the project from Github](Launch-an-existing-project#Clone-the-project-from-Github)
+* [Install the gem](Launch-an-existing-project#Install-the-gem)
+* [Install the npm js package](Launch-an-existing-project#Install-the-npm-js-package)
+* [Init your .env file](Launch-an-existing-project#init-your-env-file-with-needed-key-if-any)
+* [Set up the DB](Launch-an-existing-project#Set-up-the-DB)
 
 # Set up your computer
 [https://github.com/lewagon/setup/blob/master/UBUNTU.md](Le Wagon Setup)
