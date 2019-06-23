@@ -1,9 +1,11 @@
-# Link
+# Links
 [Cloudinary hosting lecture](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F05-Rails-MC-with-images#source)
 
 => Carrierwave, to create the PhotoUploader
 
 => Cloudinary, to upload and display Images
+
+[**Le Wagon Cheatsheets - Rails image helpers**](https://kitt.lewagon.com/knowledge/cheatsheets/rails_image_helpers)
 
 # Display cloudinary images
 ## as an image
