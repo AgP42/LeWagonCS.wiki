@@ -1,3 +1,8 @@
+On this page:
+* [Plural or singular ?](Conventions-over-configurations#plural-or-singular-)
+
+***
+
 # Plural or singular ?
 
 | Plural | Singular |
