@@ -18,6 +18,8 @@
 ***
 
 # Links
+[Le wagon CheatSheets ActiveRecord](https://kitt.lewagon.com/knowledge/cheatsheets/activerecord)
+
 [Article Medium](https://medium.com/forest-admin/rails-migrations-tricks-guide-code-cheatsheet-included-dca935354f22)
 
 [Le Wagon DB Tool](https://kitt.lewagon.com/db/)
