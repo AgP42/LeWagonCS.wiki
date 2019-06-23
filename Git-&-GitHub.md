@@ -20,6 +20,8 @@ On this page :
 ## Links
 [Git collaboration (second part of the lecture)](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F06-Airbnb-Devise#source)
 
+[cheatsheets git advanced](https://kitt.lewagon.com/knowledge/cheatsheets/git_advanced)
+
 ## Getting & Creating Projects
 
 | Command | Description |
