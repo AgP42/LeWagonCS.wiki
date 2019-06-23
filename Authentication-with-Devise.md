@@ -1,6 +1,6 @@
 > L'authentification permet de logger des utilisateurs et de restreindre l'accès par méthode entieres d'un controlleur.
 
-# Link
+# Links
 [Authentication & Devise Lecture](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F06-Airbnb-Devise#source)
 
 [How To: Add :confirmable to Users](https://github.com/plataformatec/devise/wiki/How-To:-Add-:confirmable-to-Users)
