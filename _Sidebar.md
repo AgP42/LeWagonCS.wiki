@@ -6,7 +6,6 @@
     * [**Start new Rails project**](Start-new-Rails-project)
     * [**Launch an existing Rails project**](Launch-an-existing-project)
     * [**Good Practices**](Good-practices)
-    * [**Conventions over configurations**](Conventions-over-configurations)
     * [**Deployment on Heroku**](Deployment-on-Heroku)
 * Backend :
     * [**Routes**](Routes)
