@@ -29,6 +29,20 @@ On this page :
 | `git init` | Initialize a local Git repository (Rails already init the folder) |
 | `git clone ssh://git@github.com/[username]/[repository-name].git` | Create a local copy of a remote repository |
 
+Retrieve a project (other teammates), once the project has been pushed on github
+
+All the other teammates, must retrieve the project.
+```zsh
+git clone git@github.com:username/PROJECT-NAME.git
+cd PROJECT-NAME
+
+bundle install
+yarn install
+rails db:create db:migrate
+touch .env
+echo '.env*' >> .gitignore # if not already in .gitignore
+```
+
 ## Basic Snapshotting
 ### Update from Github (every morning or each known update)
 | Command | Description |
