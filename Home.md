@@ -23,6 +23,8 @@ Basics commands on the terminal :
 * Open the browser to the new Git repo : `hub browse`
 * Open Sublim Text on the current folder : `stt`
 
+More on [Le Wagon Cheatsheets - Terminal](https://kitt.lewagon.com/knowledge/cheatsheets/terminal)
+
 ***
 Sublim shortcut (Linux)
 
