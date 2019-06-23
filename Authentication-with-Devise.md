@@ -5,6 +5,8 @@
 
 [How To: Add :confirmable to Users](https://github.com/plataformatec/devise/wiki/How-To:-Add-:confirmable-to-Users)
 
+[How to: Login with FB, Google, ...](https://github.com/plataformatec/devise/wiki/OmniAuth:-Overview)
+
 # Helpers
 * `<% user_signed_in? %>` --> return true or false. Can be use with other name that "user" if multiuser
 * `<% current_user %>` --> return an instance of the user, or nil
