@@ -11,6 +11,8 @@ Lectures not detailed here :
 13. [Background Jobs & Sidekiq](https://kitt.lewagon.com/knowledge/lectures/06-Projects%2F03-Advanced-Admin)
 15. [Testing in Rails](https://kitt.lewagon.com/knowledge/lectures/06-Projects%2F05-Build-an-API#source)
 
+***
+
 > Edit this wiki : [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
 
 ***
