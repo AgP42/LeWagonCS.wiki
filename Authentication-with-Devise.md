@@ -6,6 +6,7 @@
 [How To: Add :confirmable to Users](https://github.com/plataformatec/devise/wiki/How-To:-Add-:confirmable-to-Users)
 
 [How to: Login with FB, Google, ...](https://github.com/plataformatec/devise/wiki/OmniAuth:-Overview)
+> for facebook : need an https hosting plan
 
 # Helpers
 * `<% user_signed_in? %>` --> return true or false. Can be use with other name that "user" if multiuser
