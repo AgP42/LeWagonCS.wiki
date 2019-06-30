@@ -19,7 +19,7 @@ On this page :
 # Create new project
 ## Think !
 * That are the User stories ?
-* DataBase schema ([DB tool](https://kitt.lewagon.com/db)
+* DataBase schema ([DB tool](https://kitt.lewagon.com/db))
 * Mockups
 * Routes
 * Model : quelles sont les infos à manipuler
