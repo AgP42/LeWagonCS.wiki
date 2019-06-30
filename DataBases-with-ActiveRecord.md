@@ -77,6 +77,7 @@ When it is ok, run the migration with : `rails db:migrate`
 
 and then update the migration file as before
 ## Create a join table
+> Attention, create only the table without any model, probably not what you want !
 * `rails generate migration CreateJoinTableCabpoolLocality cabpool locality`
 # Table modifications
 ## Add column
