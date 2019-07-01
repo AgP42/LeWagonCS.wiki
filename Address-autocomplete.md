@@ -35,6 +35,6 @@ initAutocomplete();
                 params[:address],
                 class: "search-landing form-control w-100",
                 style: "border-radius: 4px",
-                id: 'search_address',
+                id: 'user_address',
                 placeholder: "Rudi-Dutschke-Straße 26, Berlin",
                 required: true %>`
