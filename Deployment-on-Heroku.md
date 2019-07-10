@@ -5,6 +5,7 @@ On this page:
 * [Command line helper](Deployment-on-Heroku#command-line-helper)
 * [Specific Deployment](Deployment-on-Heroku#specific-deployment)
   * [ActionCable messaging](Deployment-on-Heroku#actioncable-messaging)
+* [Debug](Deployment-on-Heroku#debug-what-can-made-a-deployment-fails)
 
 # Links
 [Hosting Lecture](https://kitt.lewagon.com/knowledge/lectures/05-Rails%2F05-Rails-MC-with-images#source)
