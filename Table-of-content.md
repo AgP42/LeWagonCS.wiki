@@ -39,6 +39,7 @@
       * [Command line helper](Deployment-on-Heroku#command-line-helper)
       * [Specific Deployment](Deployment-on-Heroku#specific-deployment)
         * [ActionCable messaging](Deployment-on-Heroku#actioncable-messaging)
+      * [Debug](Deployment-on-Heroku#debug-what-can-made-a-deployment-fails)
 * Backend :
     * [**Routes**](Routes)
       * [Lost ?](Routes#when-we-are-lost)
