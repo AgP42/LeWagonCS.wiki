@@ -51,3 +51,7 @@ Primary help topics, type "heroku help TOPIC" for more details:
 # Specific deployment
 ## ActionCable (messaging)
 See end of [this tuto](https://kitt.lewagon.com/knowledge/tutorials/action_cable_setup)
+
+# Debug, what can made a deployment fails
+* db to migrate ?
+* config key to add ?
