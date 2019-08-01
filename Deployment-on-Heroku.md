@@ -12,6 +12,7 @@ On this page:
 
 [Heroku.com](https://heroku.com/)
 # Deployment/Hosting
+## New project
 > Be sure your project has a PostgreSQL DB and not SQLite
 * Install Heroku : `wget -qO- https://toolbelt.heroku.com/install-ubuntu.sh | sh`
 * Login : `heroku login` --> will ask you to open your browser
@@ -19,6 +20,16 @@ On this page:
 * (`git remote -v` to see the remote repos)
 * Let's deploy : `git push heroku master`
 * Migrate the db : `heroku run rails db:migrate`
+## Existing project
+* Find Your Heroku Project Name : `heroku list`
+> This is display a list of all the Heroku projects you currently have, make sure you see the app name that you want to link with your git repo here.
+* Add The Git Remote
+  ```
+  heroku git:remote -a PROJECT_NAME -r heroku
+  ```
+> The -a parameter defines the name of your project, e.g. PROJECT_NAME, and the -r parameter defines the name of the git remote you want to use. The default value for the -r parameter is heroku.
+
+* That’s it! You can now push to heroku using the newly added remote : `git push heroku master`
 # Usefull commands :
 * open in your browser : `heroku open`
 * Show the app logs and keep listening : `heroku logs --tail`
