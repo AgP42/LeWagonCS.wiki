@@ -30,6 +30,8 @@ On this page:
 > The -a parameter defines the name of your project, e.g. PROJECT_NAME, and the -r parameter defines the name of the git remote you want to use. The default value for the -r parameter is heroku.
 
 * That’s it! You can now push to heroku using the newly added remote : `git push heroku master`
+## Push non-master branch
+* `git push heroku yourbranch:master`
 # Usefull commands :
 * open in your browser : `heroku open`
 * Show the app logs and keep listening : `heroku logs --tail`
